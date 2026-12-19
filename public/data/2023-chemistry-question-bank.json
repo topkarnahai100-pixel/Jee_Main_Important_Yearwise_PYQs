@@ -1,0 +1,6301 @@
+{
+  "document": {
+    "title": "Top 200 Chemistry Questions of JEE Main 2023",
+    "subject": "Chemistry",
+    "year": 2023,
+    "totalQuestions": 200,
+    "totalPages": 100,
+    "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+    "sessions": [
+      "APR",
+      "JAN"
+    ],
+    "examDates": [
+      "2023-01-24",
+      "2023-01-25",
+      "2023-01-29",
+      "2023-01-30",
+      "2023-01-31",
+      "2023-02-01",
+      "2023-04-06",
+      "2023-04-08",
+      "2023-04-10",
+      "2023-04-11",
+      "2023-04-12",
+      "2023-04-13",
+      "2023-04-15"
+    ],
+    "sections": {
+      "Physical Chemistry": 60,
+      "Organic Chemistry": 67,
+      "Inorganic Chemistry": 73
+    },
+    "answerKeyPage": 99,
+    "answerKeyPages": [
+      99,
+      100
+    ],
+    "cropCoordinateSystem": "normalized_top_left",
+    "extractionNotes": "All 200 questions extracted in original PDF order across Physical (60), Organic (67), and Inorganic (73) Chemistry. Exact normalized top-left cropBox coordinates extracted directly from PDF image transforms (200/200 verified, zero overlaps). Text transcription is omitted; questions render crisply via PDF.js crop panels."
+  },
+  "chapters": [
+    {
+      "index": 1,
+      "name": "Some Basic Concepts and Stoichiometry",
+      "section": "Physical Chemistry",
+      "questionCount": 6,
+      "startPage": 7,
+      "questionRange": [
+        1,
+        6
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Atomic Structure",
+      "section": "Physical Chemistry",
+      "questionCount": 8,
+      "startPage": 10,
+      "questionRange": [
+        7,
+        14
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Thermodynamics",
+      "section": "Physical Chemistry",
+      "questionCount": 4,
+      "startPage": 13,
+      "questionRange": [
+        15,
+        18
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Equilibrium",
+      "section": "Physical Chemistry",
+      "questionCount": 12,
+      "startPage": 15,
+      "questionRange": [
+        19,
+        30
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Redox Reactions",
+      "section": "Physical Chemistry",
+      "questionCount": 1,
+      "startPage": 19,
+      "questionRange": [
+        31,
+        31
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Solutions",
+      "section": "Physical Chemistry",
+      "questionCount": 8,
+      "startPage": 20,
+      "questionRange": [
+        32,
+        39
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Electrochemistry",
+      "section": "Physical Chemistry",
+      "questionCount": 10,
+      "startPage": 23,
+      "questionRange": [
+        40,
+        49
+      ]
+    },
+    {
+      "index": 8,
+      "name": "Chemical Kinetics",
+      "section": "Physical Chemistry",
+      "questionCount": 11,
+      "startPage": 27,
+      "questionRange": [
+        50,
+        60
+      ]
+    },
+    {
+      "index": 9,
+      "name": "General Organic Chemistry",
+      "section": "Organic Chemistry",
+      "questionCount": 7,
+      "startPage": 33,
+      "questionRange": [
+        61,
+        67
+      ]
+    },
+    {
+      "index": 10,
+      "name": "Hydrocarbons",
+      "section": "Organic Chemistry",
+      "questionCount": 10,
+      "startPage": 39,
+      "questionRange": [
+        68,
+        77
+      ]
+    },
+    {
+      "index": 11,
+      "name": "Haloalkanes and Haloarenes",
+      "section": "Organic Chemistry",
+      "questionCount": 6,
+      "startPage": 44,
+      "questionRange": [
+        78,
+        83
+      ]
+    },
+    {
+      "index": 12,
+      "name": "Alcohols, Phenols and Ethers",
+      "section": "Organic Chemistry",
+      "questionCount": 8,
+      "startPage": 46,
+      "questionRange": [
+        84,
+        91
+      ]
+    },
+    {
+      "index": 13,
+      "name": "Aldehydes, Ketones and Carboxylic Acids",
+      "section": "Organic Chemistry",
+      "questionCount": 7,
+      "startPage": 50,
+      "questionRange": [
+        92,
+        98
+      ]
+    },
+    {
+      "index": 14,
+      "name": "Amines",
+      "section": "Organic Chemistry",
+      "questionCount": 6,
+      "startPage": 54,
+      "questionRange": [
+        99,
+        104
+      ]
+    },
+    {
+      "index": 15,
+      "name": "Biomolecules and Polymers",
+      "section": "Organic Chemistry",
+      "questionCount": 13,
+      "startPage": 56,
+      "questionRange": [
+        105,
+        117
+      ]
+    },
+    {
+      "index": 16,
+      "name": "Purification and Characterisation",
+      "section": "Organic Chemistry",
+      "questionCount": 10,
+      "startPage": 63,
+      "questionRange": [
+        118,
+        127
+      ]
+    },
+    {
+      "index": 17,
+      "name": "Classification and Periodicity",
+      "section": "Inorganic Chemistry",
+      "questionCount": 7,
+      "startPage": 69,
+      "questionRange": [
+        128,
+        134
+      ]
+    },
+    {
+      "index": 18,
+      "name": "Chemical Bonding",
+      "section": "Inorganic Chemistry",
+      "questionCount": 14,
+      "startPage": 72,
+      "questionRange": [
+        135,
+        148
+      ]
+    },
+    {
+      "index": 19,
+      "name": "s Block Elements",
+      "section": "Inorganic Chemistry",
+      "questionCount": 4,
+      "startPage": 77,
+      "questionRange": [
+        149,
+        152
+      ]
+    },
+    {
+      "index": 20,
+      "name": "p Block Elements",
+      "section": "Inorganic Chemistry",
+      "questionCount": 8,
+      "startPage": 78,
+      "questionRange": [
+        153,
+        160
+      ]
+    },
+    {
+      "index": 21,
+      "name": "d and f Block Elements",
+      "section": "Inorganic Chemistry",
+      "questionCount": 9,
+      "startPage": 81,
+      "questionRange": [
+        161,
+        169
+      ]
+    },
+    {
+      "index": 22,
+      "name": "Coordination Compounds",
+      "section": "Inorganic Chemistry",
+      "questionCount": 24,
+      "startPage": 85,
+      "questionRange": [
+        170,
+        193
+      ]
+    },
+    {
+      "index": 23,
+      "name": "Practical Chemistry and Salt Analysis",
+      "section": "Inorganic Chemistry",
+      "questionCount": 7,
+      "startPage": 94,
+      "questionRange": [
+        194,
+        200
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "2023-CHEM-001",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 1,
+      "originalQuestionNumber": 15,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 7,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.1588,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-002",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 2,
+      "originalQuestionNumber": 13,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 7,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3096,
+          "width": 0.8067,
+          "height": 0.2111,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-003",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 3,
+      "originalQuestionNumber": 14,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "227",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 7,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5542,
+          "width": 0.8067,
+          "height": 0.2728,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-004",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 4,
+      "originalQuestionNumber": 17,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1411",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1393,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-005",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 5,
+      "originalQuestionNumber": 11,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2574,
+          "width": 0.8067,
+          "height": 0.2733,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-006",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 6,
+      "originalQuestionNumber": 1,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.4174,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-007",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 7,
+      "originalQuestionNumber": 13,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.2111,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-008",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 8,
+      "originalQuestionNumber": 18,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3619,
+          "width": 0.8067,
+          "height": 0.3704,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-009",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 9,
+      "originalQuestionNumber": 7,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 11,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2623,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-010",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 10,
+      "originalQuestionNumber": 19,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "0",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 11,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3804,
+          "width": 0.8067,
+          "height": 0.1588,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-011",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 11,
+      "originalQuestionNumber": 4,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 11,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5727,
+          "width": 0.8067,
+          "height": 0.2675,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-012",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 12,
+      "originalQuestionNumber": 18,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1952,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-013",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 13,
+      "originalQuestionNumber": 6,
+      "examDate": "2023-04-12",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3134,
+          "width": 0.8067,
+          "height": 0.219,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-014",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 14,
+      "originalQuestionNumber": 7,
+      "examDate": "2023-04-15",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5658,
+          "width": 0.8067,
+          "height": 0.2696,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-015",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 15,
+      "originalQuestionNumber": 8,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.22,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-016",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 16,
+      "originalQuestionNumber": 12,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "847",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3708,
+          "width": 0.8067,
+          "height": 0.3166,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-017",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 17,
+      "originalQuestionNumber": 19,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3488,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-018",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 18,
+      "originalQuestionNumber": 19,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1200",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4669,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-019",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 19,
+      "originalQuestionNumber": 9,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "multiple",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": [
+        "A",
+        "B"
+      ],
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.3229,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Multiple-correct answer from source key (A, B). Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-020",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 20,
+      "originalQuestionNumber": 19,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4737,
+          "width": 0.8067,
+          "height": 0.1346,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-021",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 21,
+      "originalQuestionNumber": 21,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3013,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-022",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 22,
+      "originalQuestionNumber": 13,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4194,
+          "width": 0.8067,
+          "height": 0.1419,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-023",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 23,
+      "originalQuestionNumber": 7,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5948,
+          "width": 0.8067,
+          "height": 0.134,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-024",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 24,
+      "originalQuestionNumber": 15,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7623,
+          "width": 0.8067,
+          "height": 0.1536,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-025",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 25,
+      "originalQuestionNumber": 12,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2359,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-026",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 26,
+      "originalQuestionNumber": 18,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.354,
+          "width": 0.8067,
+          "height": 0.3899,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-027",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 27,
+      "originalQuestionNumber": 17,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1747,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-028",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 28,
+      "originalQuestionNumber": 7,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2928,
+          "width": 0.8067,
+          "height": 0.1187,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-029",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 29,
+      "originalQuestionNumber": 22,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "44",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.445,
+          "width": 0.8067,
+          "height": 0.1409,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-030",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 30,
+      "originalQuestionNumber": 18,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6193,
+          "width": 0.8067,
+          "height": 0.1245,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-031",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 31,
+      "originalQuestionNumber": 1,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 19,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.1989,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-032",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 32,
+      "originalQuestionNumber": 20,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "12",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.1372,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-033",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 33,
+      "originalQuestionNumber": 20,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "5",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.288,
+          "width": 0.8067,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-034",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 34,
+      "originalQuestionNumber": 15,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "9079",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4196,
+          "width": 0.8067,
+          "height": 0.1747,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-035",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 35,
+      "originalQuestionNumber": 17,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "13",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6277,
+          "width": 0.8067,
+          "height": 0.1288,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-036",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 36,
+      "originalQuestionNumber": 14,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "148",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2797,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-037",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 37,
+      "originalQuestionNumber": 22,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "243",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3978,
+          "width": 0.8067,
+          "height": 0.2559,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-038",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 38,
+      "originalQuestionNumber": 6,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.4649,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-039",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 39,
+      "originalQuestionNumber": 5,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.583,
+          "width": 0.8067,
+          "height": 0.2359,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-040",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 40,
+      "originalQuestionNumber": 5,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.1173,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-041",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 41,
+      "originalQuestionNumber": 16,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3694,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-042",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 42,
+      "originalQuestionNumber": 18,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "10",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4875,
+          "width": 0.8067,
+          "height": 0.162,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-043",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 43,
+      "originalQuestionNumber": 12,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.683,
+          "width": 0.8067,
+          "height": 0.1018,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-044",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 44,
+      "originalQuestionNumber": 17,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1842,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-045",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 45,
+      "originalQuestionNumber": 20,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3023,
+          "width": 0.8067,
+          "height": 0.1815,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-046",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 46,
+      "originalQuestionNumber": 20,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5173,
+          "width": 0.8067,
+          "height": 0.1747,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-047",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 47,
+      "originalQuestionNumber": 10,
+      "examDate": "2023-04-12",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7254,
+          "width": 0.8067,
+          "height": 0.1857,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-048",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 48,
+      "originalQuestionNumber": 20,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "161",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1092,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-049",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 49,
+      "originalQuestionNumber": 16,
+      "examDate": "2023-04-15",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2274,
+          "width": 0.8067,
+          "height": 0.3108,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-050",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 50,
+      "originalQuestionNumber": 22,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "75",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.1034,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-051",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 51,
+      "originalQuestionNumber": 9,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2542,
+          "width": 0.8067,
+          "height": 0.1509,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-052",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 52,
+      "originalQuestionNumber": 19,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4386,
+          "width": 0.8067,
+          "height": 0.2575,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-053",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 53,
+      "originalQuestionNumber": 14,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7296,
+          "width": 0.8067,
+          "height": 0.2,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-054",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 54,
+      "originalQuestionNumber": 2,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.219,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-055",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 55,
+      "originalQuestionNumber": 13,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 29,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-056",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 56,
+      "originalQuestionNumber": 14,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 30,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3504,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-057",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 57,
+      "originalQuestionNumber": 15,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "623",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 30,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4685,
+          "width": 0.8067,
+          "height": 0.0971,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-058",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 58,
+      "originalQuestionNumber": 15,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 30,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5991,
+          "width": 0.8067,
+          "height": 0.191,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-059",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 59,
+      "originalQuestionNumber": 16,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 31,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.4068,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-060",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 60,
+      "originalQuestionNumber": 14,
+      "examDate": "2023-04-15",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "130",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 31,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.525,
+          "width": 0.8067,
+          "height": 0.1404,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-061",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 61,
+      "originalQuestionNumber": 14,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 33,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.1173,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-062",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 62,
+      "originalQuestionNumber": 4,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-063",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 63,
+      "originalQuestionNumber": 3,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 35,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5957,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-064",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 64,
+      "originalQuestionNumber": 9,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 36,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-065",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 65,
+      "originalQuestionNumber": 1,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 37,
+        "cropBox": {
+          "x": 0.1125,
+          "y": 0.0847,
+          "width": 0.7751,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-066",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 66,
+      "originalQuestionNumber": 5,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 38,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3451,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-067",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 67,
+      "originalQuestionNumber": 11,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 38,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4632,
+          "width": 0.8067,
+          "height": 0.2659,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-068",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 68,
+      "originalQuestionNumber": 4,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 39,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.6738,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-069",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 69,
+      "originalQuestionNumber": 7,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 40,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.6416,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-070",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 70,
+      "originalQuestionNumber": 19,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "12",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 40,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7598,
+          "width": 0.8067,
+          "height": 0.0997,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-071",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 71,
+      "originalQuestionNumber": 21,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 41,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1456,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-072",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 72,
+      "originalQuestionNumber": 8,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 41,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2638,
+          "width": 0.8067,
+          "height": 0.4116,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-073",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 73,
+      "originalQuestionNumber": 10,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 41,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7088,
+          "width": 0.8067,
+          "height": 0.1514,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-074",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 74,
+      "originalQuestionNumber": 20,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "70",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 42,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2944,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-075",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 75,
+      "originalQuestionNumber": 15,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 42,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4126,
+          "width": 0.8067,
+          "height": 0.1857,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-076",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 76,
+      "originalQuestionNumber": 8,
+      "examDate": "2023-04-12",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 43,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.4395,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-077",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 77,
+      "originalQuestionNumber": 10,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 43,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5577,
+          "width": 0.8067,
+          "height": 0.3683,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-078",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 78,
+      "originalQuestionNumber": 4,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 44,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.1989,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-079",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 79,
+      "originalQuestionNumber": 6,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 44,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3497,
+          "width": 0.8067,
+          "height": 0.1572,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-080",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 80,
+      "originalQuestionNumber": 12,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 44,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5404,
+          "width": 0.8067,
+          "height": 0.2501,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-081",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 81,
+      "originalQuestionNumber": 14,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 44,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.824,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-082",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 82,
+      "originalQuestionNumber": 11,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 45,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2549,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-083",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 83,
+      "originalQuestionNumber": 12,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 45,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.373,
+          "width": 0.8067,
+          "height": 0.3461,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-084",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 84,
+      "originalQuestionNumber": 3,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 46,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.1173,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-085",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 85,
+      "originalQuestionNumber": 18,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2712,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-086",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 86,
+      "originalQuestionNumber": 3,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3893,
+          "width": 0.8067,
+          "height": 0.2506,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-087",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 87,
+      "originalQuestionNumber": 14,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 48,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-088",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 88,
+      "originalQuestionNumber": 1,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 49,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.219,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-089",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 89,
+      "originalQuestionNumber": 4,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 49,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3371,
+          "width": 0.8067,
+          "height": 0.1768,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-090",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 90,
+      "originalQuestionNumber": 8,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 49,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5473,
+          "width": 0.8067,
+          "height": 0.1414,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-091",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 91,
+      "originalQuestionNumber": 3,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 49,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7222,
+          "width": 0.8067,
+          "height": 0.1979,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-092",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 92,
+      "originalQuestionNumber": 11,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 50,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.2348,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-093",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 93,
+      "originalQuestionNumber": 2,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 51,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-094",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 94,
+      "originalQuestionNumber": 7,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 52,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5889,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-095",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 95,
+      "originalQuestionNumber": 19,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 52,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.707,
+          "width": 0.8067,
+          "height": 0.1087,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-096",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 96,
+      "originalQuestionNumber": 13,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 53,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2491,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-097",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 97,
+      "originalQuestionNumber": 22,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 53,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3672,
+          "width": 0.8067,
+          "height": 0.2,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-098",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 98,
+      "originalQuestionNumber": 11,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 53,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6006,
+          "width": 0.8067,
+          "height": 0.2992,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-099",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 99,
+      "originalQuestionNumber": 14,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 54,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.219,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-100",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 100,
+      "originalQuestionNumber": 7,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 54,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3698,
+          "width": 0.8067,
+          "height": 0.2491,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-101",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 101,
+      "originalQuestionNumber": 12,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 54,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6523,
+          "width": 0.8067,
+          "height": 0.1029,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-102",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 102,
+      "originalQuestionNumber": 22,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 55,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2554,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-103",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 103,
+      "originalQuestionNumber": 19,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 55,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3735,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-104",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 104,
+      "originalQuestionNumber": 9,
+      "examDate": "2023-04-12",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 55,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4999,
+          "width": 0.8067,
+          "height": 0.3103,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-105",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 105,
+      "originalQuestionNumber": 7,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 56,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.2348,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-106",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 106,
+      "originalQuestionNumber": 7,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 56,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3856,
+          "width": 0.8067,
+          "height": 0.296,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-107",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 107,
+      "originalQuestionNumber": 17,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 57,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2712,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-108",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 108,
+      "originalQuestionNumber": 19,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "360",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 57,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3893,
+          "width": 0.8067,
+          "height": 0.1699,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-109",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 109,
+      "originalQuestionNumber": 4,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 57,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5927,
+          "width": 0.8067,
+          "height": 0.219,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-110",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 110,
+      "originalQuestionNumber": 16,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 58,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-111",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 111,
+      "originalQuestionNumber": 13,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 58,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.211,
+          "width": 0.8067,
+          "height": 0.2491,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-112",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 112,
+      "originalQuestionNumber": 3,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 59,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5382,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-113",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 113,
+      "originalQuestionNumber": 13,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 60,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-114",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 114,
+      "originalQuestionNumber": 17,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 60,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.8131,
+          "width": 0.8067,
+          "height": 0.0971,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-115",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 115,
+      "originalQuestionNumber": 14,
+      "examDate": "2023-04-12",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "10",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 61,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1562,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-116",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 116,
+      "originalQuestionNumber": 12,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 61,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2743,
+          "width": 0.8067,
+          "height": 0.1715,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-117",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 117,
+      "originalQuestionNumber": 5,
+      "examDate": "2023-04-15",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 62,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5266,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-118",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Purification and Characterisation",
+      "topic": "Organic Chemistry",
+      "questionNumber": 118,
+      "originalQuestionNumber": 18,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "42",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 63,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.1768,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-119",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Purification and Characterisation",
+      "topic": "Organic Chemistry",
+      "questionNumber": 119,
+      "originalQuestionNumber": 12,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 63,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3276,
+          "width": 0.8067,
+          "height": 0.2433,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-120",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Purification and Characterisation",
+      "topic": "Organic Chemistry",
+      "questionNumber": 120,
+      "originalQuestionNumber": 9,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 63,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6043,
+          "width": 0.8067,
+          "height": 0.2137,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-121",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Purification and Characterisation",
+      "topic": "Organic Chemistry",
+      "questionNumber": 121,
+      "originalQuestionNumber": 2,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 64,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5298,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-122",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Purification and Characterisation",
+      "topic": "Organic Chemistry",
+      "questionNumber": 122,
+      "originalQuestionNumber": 14,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 65,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3752,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-123",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Purification and Characterisation",
+      "topic": "Organic Chemistry",
+      "questionNumber": 123,
+      "originalQuestionNumber": 15,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 65,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4933,
+          "width": 0.8067,
+          "height": 0.2491,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-124",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Purification and Characterisation",
+      "topic": "Organic Chemistry",
+      "questionNumber": 124,
+      "originalQuestionNumber": 8,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 65,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7758,
+          "width": 0.8067,
+          "height": 0.1235,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-125",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Purification and Characterisation",
+      "topic": "Organic Chemistry",
+      "questionNumber": 125,
+      "originalQuestionNumber": 10,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 66,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1193,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-126",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Purification and Characterisation",
+      "topic": "Organic Chemistry",
+      "questionNumber": 126,
+      "originalQuestionNumber": 9,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 66,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2374,
+          "width": 0.8067,
+          "height": 0.5092,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-127",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Purification and Characterisation",
+      "topic": "Organic Chemistry",
+      "questionNumber": 127,
+      "originalQuestionNumber": 4,
+      "examDate": "2023-04-15",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 67,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1583,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-128",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 128,
+      "originalQuestionNumber": 11,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 69,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.1414,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-129",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 129,
+      "originalQuestionNumber": 1,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 69,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2922,
+          "width": 0.8067,
+          "height": 0.2353,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-130",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 130,
+      "originalQuestionNumber": 12,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 69,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.561,
+          "width": 0.8067,
+          "height": 0.2491,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-131",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 131,
+      "originalQuestionNumber": 6,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 70,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3367,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-132",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 132,
+      "originalQuestionNumber": 3,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 70,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4548,
+          "width": 0.8067,
+          "height": 0.1024,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-133",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 133,
+      "originalQuestionNumber": 4,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 70,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5906,
+          "width": 0.8067,
+          "height": 0.2348,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-134",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 134,
+      "originalQuestionNumber": 2,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 71,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.6105,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-135",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 135,
+      "originalQuestionNumber": 6,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 72,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.2411,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-136",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 136,
+      "originalQuestionNumber": 10,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 72,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3919,
+          "width": 0.8067,
+          "height": 0.1224,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-137",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 137,
+      "originalQuestionNumber": 3,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 72,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5478,
+          "width": 0.8067,
+          "height": 0.1646,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-138",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 138,
+      "originalQuestionNumber": 11,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 73,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2063,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-139",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 139,
+      "originalQuestionNumber": 8,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 73,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3244,
+          "width": 0.8067,
+          "height": 0.3715,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-140",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 140,
+      "originalQuestionNumber": 13,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 74,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2491,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-141",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 141,
+      "originalQuestionNumber": 16,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "5",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 74,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3672,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-142",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 142,
+      "originalQuestionNumber": 13,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 74,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4935,
+          "width": 0.8067,
+          "height": 0.0971,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-143",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 143,
+      "originalQuestionNumber": 16,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 74,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6241,
+          "width": 0.8067,
+          "height": 0.1588,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-144",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 144,
+      "originalQuestionNumber": 16,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 74,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.8164,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-145",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 145,
+      "originalQuestionNumber": 5,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 75,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2348,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-146",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 146,
+      "originalQuestionNumber": 8,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 75,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3529,
+          "width": 0.8067,
+          "height": 0.22,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-147",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 147,
+      "originalQuestionNumber": 9,
+      "examDate": "2023-04-15",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 75,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6064,
+          "width": 0.8067,
+          "height": 0.2654,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-148",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 148,
+      "originalQuestionNumber": 22,
+      "examDate": "2023-04-15",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "5",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 76,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2517,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-149",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "s Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 149,
+      "originalQuestionNumber": 16,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "15",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 77,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.1551,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-150",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "s Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 150,
+      "originalQuestionNumber": 6,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 77,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3059,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-151",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "s Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 151,
+      "originalQuestionNumber": 1,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 77,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4328,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-152",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "s Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 152,
+      "originalQuestionNumber": 21,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "224",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 77,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5591,
+          "width": 0.8067,
+          "height": 0.2,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-153",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 153,
+      "originalQuestionNumber": 11,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 78,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.1029,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-154",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 154,
+      "originalQuestionNumber": 4,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 78,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2537,
+          "width": 0.8067,
+          "height": 0.3129,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-155",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 155,
+      "originalQuestionNumber": 21,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 78,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6001,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-156",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 156,
+      "originalQuestionNumber": 8,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 78,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7275,
+          "width": 0.8067,
+          "height": 0.0987,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-157",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 157,
+      "originalQuestionNumber": 21,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "5",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 79,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1013,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-158",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 158,
+      "originalQuestionNumber": 1,
+      "examDate": "2023-04-12",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 79,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2194,
+          "width": 0.8067,
+          "height": 0.219,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-159",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 159,
+      "originalQuestionNumber": 6,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 80,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5667,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-160",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 160,
+      "originalQuestionNumber": 3,
+      "examDate": "2023-04-15",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 80,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6848,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-161",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 161,
+      "originalQuestionNumber": 3,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 81,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.4554,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-162",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 162,
+      "originalQuestionNumber": 8,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 81,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6062,
+          "width": 0.8067,
+          "height": 0.1309,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-163",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 163,
+      "originalQuestionNumber": 20,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 81,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7705,
+          "width": 0.8067,
+          "height": 0.1177,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-164",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 164,
+      "originalQuestionNumber": 7,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 82,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1842,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-165",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 165,
+      "originalQuestionNumber": 9,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 82,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3023,
+          "width": 0.8067,
+          "height": 0.2707,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-166",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 166,
+      "originalQuestionNumber": 8,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 83,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3746,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-167",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 167,
+      "originalQuestionNumber": 6,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 83,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4928,
+          "width": 0.8067,
+          "height": 0.2047,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-168",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 168,
+      "originalQuestionNumber": 14,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 83,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.731,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-169",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 169,
+      "originalQuestionNumber": 9,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 84,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-170",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 170,
+      "originalQuestionNumber": 21,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 85,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-171",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 171,
+      "originalQuestionNumber": 10,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 85,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2442,
+          "width": 0.8067,
+          "height": 0.1018,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-172",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 172,
+      "originalQuestionNumber": 13,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 85,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3795,
+          "width": 0.8067,
+          "height": 0.3008,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-173",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 173,
+      "originalQuestionNumber": 22,
+      "examDate": "2023-01-24",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "7",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 85,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7137,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-174",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 174,
+      "originalQuestionNumber": 17,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "5",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 86,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1483,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-175",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 175,
+      "originalQuestionNumber": 8,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 86,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2664,
+          "width": 0.8067,
+          "height": 0.1229,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-176",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 176,
+      "originalQuestionNumber": 10,
+      "examDate": "2023-01-29",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 86,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4228,
+          "width": 0.8067,
+          "height": 0.2026,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-177",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 177,
+      "originalQuestionNumber": 5,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 87,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3277,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-178",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 178,
+      "originalQuestionNumber": 13,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 88,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5773,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-179",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 179,
+      "originalQuestionNumber": 21,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "480",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 88,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6954,
+          "width": 0.8067,
+          "height": 0.1409,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-180",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 180,
+      "originalQuestionNumber": 1,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 89,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2353,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-181",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 181,
+      "originalQuestionNumber": 7,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 89,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3535,
+          "width": 0.8067,
+          "height": 0.2512,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-182",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 182,
+      "originalQuestionNumber": 22,
+      "examDate": "2023-04-06",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 89,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6381,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-183",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 183,
+      "originalQuestionNumber": 1,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 90,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2491,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-184",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 184,
+      "originalQuestionNumber": 14,
+      "examDate": "2023-04-08",
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 90,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3672,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-185",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 185,
+      "originalQuestionNumber": 6,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 90,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4935,
+          "width": 0.8067,
+          "height": 0.3071,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-186",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 186,
+      "originalQuestionNumber": 9,
+      "examDate": "2023-04-10",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 91,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2491,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-187",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 187,
+      "originalQuestionNumber": 3,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 91,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3672,
+          "width": 0.8067,
+          "height": 0.2517,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-188",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 188,
+      "originalQuestionNumber": 10,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 91,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6523,
+          "width": 0.8067,
+          "height": 0.2406,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-189",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 189,
+      "originalQuestionNumber": 12,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 92,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-190",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 190,
+      "originalQuestionNumber": 2,
+      "examDate": "2023-04-12",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 93,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2491,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-191",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 191,
+      "originalQuestionNumber": 4,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 93,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3672,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-192",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 192,
+      "originalQuestionNumber": 5,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 93,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.494,
+          "width": 0.8067,
+          "height": 0.2058,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-193",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 193,
+      "originalQuestionNumber": 7,
+      "examDate": "2023-04-13",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 93,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7333,
+          "width": 0.8067,
+          "height": 0.1018,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-194",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Practical Chemistry and Salt Analysis",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 194,
+      "originalQuestionNumber": 9,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 94,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.1404,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-195",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Practical Chemistry and Salt Analysis",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 195,
+      "originalQuestionNumber": 12,
+      "examDate": "2023-02-01",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 94,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2912,
+          "width": 0.8067,
+          "height": 0.2359,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Exam date is 1 Feb 2023; source PDF labels this under the JAN session. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-196",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Practical Chemistry and Salt Analysis",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 196,
+      "originalQuestionNumber": 6,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 95,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-197",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Practical Chemistry and Salt Analysis",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 197,
+      "originalQuestionNumber": 13,
+      "examDate": "2023-01-25",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 96,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2506,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-198",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Practical Chemistry and Salt Analysis",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 198,
+      "originalQuestionNumber": 3,
+      "examDate": "2023-01-30",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 96,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3688,
+          "width": 0.8067,
+          "height": 0.182,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-199",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Practical Chemistry and Salt Analysis",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 199,
+      "originalQuestionNumber": 11,
+      "examDate": "2023-01-31",
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 96,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5843,
+          "width": 0.8067,
+          "height": 0.2696,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2023-CHEM-200",
+      "year": 2023,
+      "subject": "Chemistry",
+      "chapter": "Practical Chemistry and Salt Analysis",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 200,
+      "originalQuestionNumber": 8,
+      "examDate": "2023-04-11",
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2023_compressed_fc024afa.pdf",
+        "sourcePage": 97,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1499,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    }
+  ]
+}

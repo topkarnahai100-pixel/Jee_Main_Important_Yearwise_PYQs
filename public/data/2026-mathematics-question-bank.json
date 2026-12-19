@@ -1,0 +1,6271 @@
+{
+  "document": {
+    "title": "Top 200 Mathematics Questions of JEE Main 2026",
+    "subject": "Mathematics",
+    "year": 2026,
+    "totalQuestions": 200,
+    "totalPages": 51,
+    "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+    "sessions": [
+      "JAN",
+      "APR"
+    ],
+    "examDates": [],
+    "answerKeyPage": 51,
+    "cropCoordinateSystem": "normalized_top_left",
+    "extractionNotes": "Source PDF uses a QUESTION NNN | JAN/APRIL header layout without day-of-month exam dates or external original question numbers, so examDate and originalQuestionNumber are null (\"APRIL\" normalized to \"APR\"). Q152 (p.37), Q161 (p.39), and Q188 (p.46) each span two separate panels on the same page and include both regions in source.cropBoxes. Q65 (key \"A, B, C, D\") and Q129 (key \"944\") are flagged for manual type-vs-key verification. questionLatex is omitted (null) so each question renders faithfully from its verified PDF crop panel."
+  },
+  "chapters": [
+    {
+      "index": 1,
+      "name": "Sets, Relations and Functions",
+      "questionCount": 15,
+      "startPage": 4,
+      "questionRange": [
+        1,
+        15
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Quadratic Equations",
+      "questionCount": 10,
+      "startPage": 8,
+      "questionRange": [
+        16,
+        25
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Complex Numbers",
+      "questionCount": 7,
+      "startPage": 10,
+      "questionRange": [
+        26,
+        32
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Sequences and Series",
+      "questionCount": 15,
+      "startPage": 12,
+      "questionRange": [
+        33,
+        47
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Binomial Theorem",
+      "questionCount": 6,
+      "startPage": 15,
+      "questionRange": [
+        48,
+        53
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Permutations and Combinations",
+      "questionCount": 6,
+      "startPage": 16,
+      "questionRange": [
+        54,
+        59
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Probability",
+      "questionCount": 8,
+      "startPage": 17,
+      "questionRange": [
+        60,
+        67
+      ]
+    },
+    {
+      "index": 8,
+      "name": "Matrices and Determinants",
+      "questionCount": 11,
+      "startPage": 19,
+      "questionRange": [
+        68,
+        78
+      ]
+    },
+    {
+      "index": 9,
+      "name": "Straight Lines",
+      "questionCount": 11,
+      "startPage": 22,
+      "questionRange": [
+        79,
+        89
+      ]
+    },
+    {
+      "index": 10,
+      "name": "Conic Sections",
+      "questionCount": 26,
+      "startPage": 25,
+      "questionRange": [
+        90,
+        115
+      ]
+    },
+    {
+      "index": 11,
+      "name": "Three Dimensional Geometry",
+      "questionCount": 10,
+      "startPage": 30,
+      "questionRange": [
+        116,
+        125
+      ]
+    },
+    {
+      "index": 12,
+      "name": "Vector Algebra",
+      "questionCount": 10,
+      "startPage": 32,
+      "questionRange": [
+        126,
+        135
+      ]
+    },
+    {
+      "index": 13,
+      "name": "Trigonometry",
+      "questionCount": 10,
+      "startPage": 34,
+      "questionRange": [
+        136,
+        145
+      ]
+    },
+    {
+      "index": 14,
+      "name": "Limits, Continuity and Differentiability",
+      "questionCount": 10,
+      "startPage": 36,
+      "questionRange": [
+        146,
+        155
+      ]
+    },
+    {
+      "index": 15,
+      "name": "Applications of Derivatives",
+      "questionCount": 9,
+      "startPage": 38,
+      "questionRange": [
+        156,
+        164
+      ]
+    },
+    {
+      "index": 16,
+      "name": "Integral Calculus",
+      "questionCount": 18,
+      "startPage": 41,
+      "questionRange": [
+        165,
+        182
+      ]
+    },
+    {
+      "index": 17,
+      "name": "Differential Equations",
+      "questionCount": 7,
+      "startPage": 45,
+      "questionRange": [
+        183,
+        189
+      ]
+    },
+    {
+      "index": 18,
+      "name": "Statistics",
+      "questionCount": 9,
+      "startPage": 47,
+      "questionRange": [
+        190,
+        198
+      ]
+    },
+    {
+      "index": 19,
+      "name": "Number Theory and Divisibility",
+      "questionCount": 2,
+      "startPage": 49,
+      "questionRange": [
+        199,
+        200
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "2026-MATH-001",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 1,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 4,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.104,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-002",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 2,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 4,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2548,
+          "width": 0.9071,
+          "height": 0.1268,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-003",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 3,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 4,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4137,
+          "width": 0.9071,
+          "height": 0.121,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-004",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 4,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 4,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5668,
+          "width": 0.9071,
+          "height": 0.2419,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-005",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 5,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 5,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.1308,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-006",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 6,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 5,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2555,
+          "width": 0.9071,
+          "height": 0.104,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-007",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 7,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 5,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3915,
+          "width": 0.9071,
+          "height": 0.223,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-008",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 8,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "32",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 5,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6465,
+          "width": 0.9071,
+          "height": 0.121,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-009",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 9,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "9",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 5,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.7996,
+          "width": 0.9071,
+          "height": 0.0791,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-010",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 10,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "65",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 6,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.1268,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-011",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 11,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 6,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2516,
+          "width": 0.9071,
+          "height": 0.153,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-012",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 12,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 6,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4366,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-013",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 13,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 6,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5668,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-014",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 14,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 6,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6969,
+          "width": 0.9071,
+          "height": 0.172,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-015",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 15,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 7,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.117,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-016",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 16,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.1033,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-017",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 17,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1333",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2542,
+          "width": 0.9071,
+          "height": 0.0987,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-018",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 18,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.385,
+          "width": 0.9071,
+          "height": 0.1223,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-019",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 19,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "17",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5393,
+          "width": 0.9071,
+          "height": 0.1046,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-020",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 20,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "225",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.676,
+          "width": 0.9071,
+          "height": 0.1589,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-021",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 21,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.1079,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-022",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 22,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2326,
+          "width": 0.9071,
+          "height": 0.1033,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-023",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 23,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.368,
+          "width": 0.9071,
+          "height": 0.104,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-024",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 24,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.504,
+          "width": 0.9071,
+          "height": 0.104,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-025",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 25,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.64,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-026",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 26,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "9",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.1275,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-027",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 27,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "5",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2783,
+          "width": 0.9071,
+          "height": 0.1079,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-028",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 28,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "36",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4183,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-029",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 29,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "20",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5484,
+          "width": 0.9071,
+          "height": 0.1033,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-030",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 30,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1979",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6838,
+          "width": 0.9071,
+          "height": 0.104,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-031",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 31,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.8199,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-032",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 32,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 11,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.1033,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-033",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 33,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.0791,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-034",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 34,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.23,
+          "width": 0.9071,
+          "height": 0.0804,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-035",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 35,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3425,
+          "width": 0.9071,
+          "height": 0.1929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-036",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 36,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5674,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-037",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 37,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "18",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6976,
+          "width": 0.9071,
+          "height": 0.121,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-038",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 38,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "660",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.104,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-039",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 39,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "49",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2287,
+          "width": 0.9071,
+          "height": 0.1013,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-040",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 40,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "16",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3621,
+          "width": 0.9071,
+          "height": 0.121,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-041",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 41,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5151,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-042",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 42,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6446,
+          "width": 0.9071,
+          "height": 0.104,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-043",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 43,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.7806,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-044",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 44,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.1452,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-045",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 45,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2699,
+          "width": 0.9071,
+          "height": 0.1399,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-046",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 46,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4419,
+          "width": 0.9071,
+          "height": 0.1059,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-047",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 47,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "16",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5799,
+          "width": 0.9071,
+          "height": 0.1236,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-048",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "topic": null,
+      "questionNumber": 48,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "16",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.1033,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-049",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "topic": null,
+      "questionNumber": 49,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "260",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2542,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-050",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "topic": null,
+      "questionNumber": 50,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3843,
+          "width": 0.9071,
+          "height": 0.1353,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-051",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "topic": null,
+      "questionNumber": 51,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5517,
+          "width": 0.9071,
+          "height": 0.121,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-052",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "topic": null,
+      "questionNumber": 52,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.7047,
+          "width": 0.9071,
+          "height": 0.0791,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-053",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "topic": null,
+      "questionNumber": 53,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.8159,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-054",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "topic": null,
+      "questionNumber": 54,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.1138,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-055",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "topic": null,
+      "questionNumber": 55,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2646,
+          "width": 0.9071,
+          "height": 0.104,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-056",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "topic": null,
+      "questionNumber": 56,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "62",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4006,
+          "width": 0.9071,
+          "height": 0.0791,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-057",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "topic": null,
+      "questionNumber": 57,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "12",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5118,
+          "width": 0.9071,
+          "height": 0.1046,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-058",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "topic": null,
+      "questionNumber": 58,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1565",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6485,
+          "width": 0.9071,
+          "height": 0.0994,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-059",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "topic": null,
+      "questionNumber": 59,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "311",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.78,
+          "width": 0.9071,
+          "height": 0.1399,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-060",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": null,
+      "questionNumber": 60,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1422",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.083,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-061",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": null,
+      "questionNumber": 61,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2339,
+          "width": 0.9071,
+          "height": 0.1406,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-062",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": null,
+      "questionNumber": 62,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4065,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-063",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": null,
+      "questionNumber": 63,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.536,
+          "width": 0.9071,
+          "height": 0.0987,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-064",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": null,
+      "questionNumber": 64,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6668,
+          "width": 0.9071,
+          "height": 0.0791,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-065",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": null,
+      "questionNumber": 65,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "multiple",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.778,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Verify question type vs source answer key (key lists A, B, C, D). Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-066",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": null,
+      "questionNumber": 66,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "15",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.1399,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-067",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": null,
+      "questionNumber": 67,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "5",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2646,
+          "width": 0.9071,
+          "height": 0.1752,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-068",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 68,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 19,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.104,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-069",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 69,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "9",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 19,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2548,
+          "width": 0.9071,
+          "height": 0.1079,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-070",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 70,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 19,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3948,
+          "width": 0.9071,
+          "height": 0.1935,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-071",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 71,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 19,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6204,
+          "width": 0.9071,
+          "height": 0.102,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-072",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 72,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.2243,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-073",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 73,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.349,
+          "width": 0.9071,
+          "height": 0.1144,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-074",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 74,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4955,
+          "width": 0.9071,
+          "height": 0.102,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-075",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 75,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6295,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-076",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 76,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.2184,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-077",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 77,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3431,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-078",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 78,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "312",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4732,
+          "width": 0.9071,
+          "height": 0.1661,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-079",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "topic": null,
+      "questionNumber": 79,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "64",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.121,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-080",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "topic": null,
+      "questionNumber": 80,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "42",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2718,
+          "width": 0.9071,
+          "height": 0.1223,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-081",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "topic": null,
+      "questionNumber": 81,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4261,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-082",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "topic": null,
+      "questionNumber": 82,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5556,
+          "width": 0.9071,
+          "height": 0.1216,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-083",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "topic": null,
+      "questionNumber": 83,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.7093,
+          "width": 0.9071,
+          "height": 0.1216,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-084",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "topic": null,
+      "questionNumber": 84,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-085",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "topic": null,
+      "questionNumber": 85,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2228,
+          "width": 0.9071,
+          "height": 0.1223,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-086",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "topic": null,
+      "questionNumber": 86,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "976",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3771,
+          "width": 0.9071,
+          "height": 0.1314,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-087",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "topic": null,
+      "questionNumber": 87,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "210",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5406,
+          "width": 0.9071,
+          "height": 0.1216,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-088",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "topic": null,
+      "questionNumber": 88,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "170",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6943,
+          "width": 0.9071,
+          "height": 0.0987,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-089",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "topic": null,
+      "questionNumber": 89,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "0",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.121,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-090",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 90,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "9",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.121,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-091",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 91,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2718,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-092",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 92,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4013,
+          "width": 0.9071,
+          "height": 0.1072,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-093",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 93,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5406,
+          "width": 0.9071,
+          "height": 0.1223,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-094",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 94,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6949,
+          "width": 0.9071,
+          "height": 0.1033,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-095",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 95,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.8303,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-096",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 96,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-097",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 97,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "8",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2228,
+          "width": 0.9071,
+          "height": 0.1399,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-098",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 98,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "90",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3948,
+          "width": 0.9071,
+          "height": 0.1197,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-099",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 99,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5465,
+          "width": 0.9071,
+          "height": 0.1033,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-100",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 100,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "210",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6819,
+          "width": 0.9071,
+          "height": 0.0987,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-101",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 101,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.8127,
+          "width": 0.9071,
+          "height": 0.1216,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-102",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 102,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-103",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 103,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2221,
+          "width": 0.9071,
+          "height": 0.1216,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-104",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 104,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3758,
+          "width": 0.9071,
+          "height": 0.1223,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-105",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 105,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5302,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-106",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 106,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6597,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-107",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 107,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "120",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.7898,
+          "width": 0.9071,
+          "height": 0.1033,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-108",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 108,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "34",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.1216,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-109",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 109,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "18",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2463,
+          "width": 0.9071,
+          "height": 0.1216,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-110",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 110,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "24",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-111",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 111,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "10",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5302,
+          "width": 0.9071,
+          "height": 0.121,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-112",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 112,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6832,
+          "width": 0.9071,
+          "height": 0.1471,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-113",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 113,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.8624,
+          "width": 0.9071,
+          "height": 0.0791,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-114",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 114,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 29,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.1216,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-115",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 115,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 29,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2463,
+          "width": 0.9071,
+          "height": 0.0791,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-116",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 116,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 30,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.1275,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-117",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 117,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 30,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2783,
+          "width": 0.9071,
+          "height": 0.1484,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-118",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 118,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 30,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4588,
+          "width": 0.9071,
+          "height": 0.1151,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-119",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 119,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "91",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 30,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.606,
+          "width": 0.9071,
+          "height": 0.104,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-120",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 120,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "81",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 30,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.742,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-121",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 121,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "8",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 31,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.1046,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-122",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 122,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "192",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 31,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2293,
+          "width": 0.9071,
+          "height": 0.104,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-123",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 123,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 31,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3654,
+          "width": 0.9071,
+          "height": 0.1105,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-124",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 124,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 31,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5079,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-125",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 125,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 31,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6374,
+          "width": 0.9071,
+          "height": 0.151,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-126",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 126,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 32,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.1589,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-127",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 127,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 32,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3097,
+          "width": 0.9071,
+          "height": 0.1353,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-128",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 128,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 32,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4771,
+          "width": 0.9071,
+          "height": 0.085,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-129",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 129,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "944",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 32,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5942,
+          "width": 0.9071,
+          "height": 0.1079,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Verify question type vs source answer key (key lists 944). Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-130",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 130,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 32,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.7342,
+          "width": 0.9071,
+          "height": 0.1177,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-131",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 131,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "9",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 33,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.1288,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-132",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 132,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "16",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 33,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2535,
+          "width": 0.9071,
+          "height": 0.1151,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-133",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 133,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "5",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 33,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4007,
+          "width": 0.9071,
+          "height": 0.202,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-134",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 134,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 33,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6348,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-135",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 135,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 33,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.7643,
+          "width": 0.9071,
+          "height": 0.1085,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-136",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 136,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-137",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 137,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2483,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-138",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 138,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3784,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-139",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 139,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5086,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-140",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 140,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "9",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6381,
+          "width": 0.9071,
+          "height": 0.0804,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-141",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 141,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.7506,
+          "width": 0.9071,
+          "height": 0.1367,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-142",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 142,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 35,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.0987,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-143",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 143,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 35,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2234,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-144",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 144,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 35,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3529,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-145",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 145,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 35,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4824,
+          "width": 0.9071,
+          "height": 0.2426,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-146",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 146,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 36,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.1471,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-147",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 147,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 36,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.298,
+          "width": 0.9071,
+          "height": 0.1157,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-148",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 148,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 36,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4458,
+          "width": 0.9071,
+          "height": 0.1707,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-149",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 149,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 36,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6485,
+          "width": 0.9071,
+          "height": 0.1053,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-150",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 150,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 36,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.7858,
+          "width": 0.9071,
+          "height": 0.1085,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-151",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 151,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "18",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 37,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-152",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 152,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "7",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 37,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2228,
+          "width": 0.9071,
+          "height": 0.0883,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true,
+        "cropBoxes": [
+          {
+            "x": 0.047,
+            "y": 0.2228,
+            "width": 0.9071,
+            "height": 0.0883,
+            "coordinateSystem": "normalized_top_left",
+            "sourcePage": 37
+          },
+          {
+            "x": 0.047,
+            "y": 0.3419,
+            "width": 0.9071,
+            "height": 0.0144,
+            "coordinateSystem": "normalized_top_left",
+            "sourcePage": 37
+          }
+        ]
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-153",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 153,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "19",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 37,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3884,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-154",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 154,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "16",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 37,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5185,
+          "width": 0.9071,
+          "height": 0.1491,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-155",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 155,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "48",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 37,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6997,
+          "width": 0.9071,
+          "height": 0.1046,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-156",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 156,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 38,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.1197,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-157",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 157,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 38,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2705,
+          "width": 0.9071,
+          "height": 0.2524,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-158",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 158,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 38,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.555,
+          "width": 0.9071,
+          "height": 0.1053,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-159",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 159,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 38,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6923,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-160",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 160,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 39,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.2177,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-161",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 161,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 39,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3424,
+          "width": 0.9071,
+          "height": 0.1327,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true,
+        "cropBoxes": [
+          {
+            "x": 0.047,
+            "y": 0.3424,
+            "width": 0.9071,
+            "height": 0.1327,
+            "coordinateSystem": "normalized_top_left",
+            "sourcePage": 39
+          },
+          {
+            "x": 0.047,
+            "y": 0.5061,
+            "width": 0.9071,
+            "height": 0.0144,
+            "coordinateSystem": "normalized_top_left",
+            "sourcePage": 39
+          }
+        ]
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-162",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 162,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "72",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 39,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5525,
+          "width": 0.9071,
+          "height": 0.0987,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-163",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 163,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "126",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 39,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6833,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-164",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 164,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "21",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 40,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.2197,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-165",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 165,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2048",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 41,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-166",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 166,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 41,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2483,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-167",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 167,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 41,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3778,
+          "width": 0.9071,
+          "height": 0.1033,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-168",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 168,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 41,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5131,
+          "width": 0.9071,
+          "height": 0.1059,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-169",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 169,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 41,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6511,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-170",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 170,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 41,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.7806,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-171",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 171,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 42,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-172",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 172,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 42,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2228,
+          "width": 0.9071,
+          "height": 0.121,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-173",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 173,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "15",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 42,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3758,
+          "width": 0.9071,
+          "height": 0.104,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-174",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 174,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "30",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 42,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5119,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-175",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 175,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "18",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 42,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6413,
+          "width": 0.9071,
+          "height": 0.2661,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-176",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 176,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "162",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 43,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.1053,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-177",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 177,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 43,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.23,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-178",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 178,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 43,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3595,
+          "width": 0.9071,
+          "height": 0.104,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-179",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 179,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 43,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4955,
+          "width": 0.9071,
+          "height": 0.104,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-180",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 180,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 43,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6315,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-181",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 181,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 43,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.761,
+          "width": 0.9071,
+          "height": 0.1229,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-182",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 182,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 44,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.0974,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-183",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 183,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 45,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.1262,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-184",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 184,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 45,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.277,
+          "width": 0.9071,
+          "height": 0.1072,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-185",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 185,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "80",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 45,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4163,
+          "width": 0.9071,
+          "height": 0.1308,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-186",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 186,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 45,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.5792,
+          "width": 0.9071,
+          "height": 0.136,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-187",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 187,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1279",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 45,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.7472,
+          "width": 0.9071,
+          "height": 0.1085,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-188",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 188,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 46,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.0837,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true,
+        "cropBoxes": [
+          {
+            "x": 0.047,
+            "y": 0.0926,
+            "width": 0.9071,
+            "height": 0.0837,
+            "coordinateSystem": "normalized_top_left",
+            "sourcePage": 46
+          },
+          {
+            "x": 0.047,
+            "y": 0.2072,
+            "width": 0.9071,
+            "height": 0.0144,
+            "coordinateSystem": "normalized_top_left",
+            "sourcePage": 46
+          }
+        ]
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-189",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 189,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 46,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2537,
+          "width": 0.9071,
+          "height": 0.1079,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-190",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "topic": null,
+      "questionNumber": 190,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.1223,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-191",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "topic": null,
+      "questionNumber": 191,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2731,
+          "width": 0.9071,
+          "height": 0.1622,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-192",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "topic": null,
+      "questionNumber": 192,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4673,
+          "width": 0.9071,
+          "height": 0.102,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-193",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "topic": null,
+      "questionNumber": 193,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6014,
+          "width": 0.9071,
+          "height": 0.1046,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-194",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "topic": null,
+      "questionNumber": 194,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.7381,
+          "width": 0.9071,
+          "height": 0.121,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-195",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "topic": null,
+      "questionNumber": 195,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 48,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.0926,
+          "width": 0.9071,
+          "height": 0.1844,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-196",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "topic": null,
+      "questionNumber": 196,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 48,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.3091,
+          "width": 0.9071,
+          "height": 0.121,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-197",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "topic": null,
+      "questionNumber": 197,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "12",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 48,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.4621,
+          "width": 0.9071,
+          "height": 0.1216,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-198",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "topic": null,
+      "questionNumber": 198,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "APR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 48,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.6158,
+          "width": 0.9071,
+          "height": 0.1033,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-199",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Number Theory and Divisibility",
+      "topic": null,
+      "questionNumber": 199,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "18",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 49,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.1188,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2026-MATH-200",
+      "year": 2026,
+      "subject": "Mathematics",
+      "chapter": "Number Theory and Divisibility",
+      "topic": null,
+      "questionNumber": 200,
+      "originalQuestionNumber": null,
+      "examDate": null,
+      "session": "JAN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "395",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2026_07b69bcd.pdf",
+        "sourcePage": 49,
+        "cropBox": {
+          "x": 0.047,
+          "y": 0.2489,
+          "width": 0.9071,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    }
+  ]
+}

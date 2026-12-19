@@ -1,0 +1,6226 @@
+{
+  "document": {
+    "title": "Top 200 Mathematics Questions of JEE Main 2022",
+    "subject": "Mathematics",
+    "year": 2022,
+    "totalQuestions": 200,
+    "totalPages": 58,
+    "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+    "sessions": [
+      "JUN",
+      "JUL"
+    ],
+    "examDates": [
+      "2022-06-24",
+      "2022-06-25",
+      "2022-06-26",
+      "2022-06-27",
+      "2022-06-28",
+      "2022-06-29",
+      "2022-06-30",
+      "2022-07-25",
+      "2022-07-26",
+      "2022-07-27",
+      "2022-07-28",
+      "2022-07-29",
+      "2022-07-30"
+    ],
+    "answerKeyPage": 58,
+    "cropCoordinateSystem": "normalized_top_left",
+    "extractionNotes": "All 200 questions include exact normalized top-left cropBox coordinates extracted from the PDF content streams, along with official chapter, exam date, session, original question number, type, and answer key from page 58. questionLatex is omitted (null) so each question renders faithfully from its verified PDF crop panel."
+  },
+  "chapters": [
+    {
+      "index": 1,
+      "name": "Sets, Relations and Functions",
+      "questionCount": 14,
+      "startPage": 4,
+      "questionRange": [
+        1,
+        14
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Complex Numbers",
+      "questionCount": 11,
+      "startPage": 8,
+      "questionRange": [
+        15,
+        25
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Quadratic Equations",
+      "questionCount": 10,
+      "startPage": 11,
+      "questionRange": [
+        26,
+        35
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Matrices and Determinants",
+      "questionCount": 15,
+      "startPage": 13,
+      "questionRange": [
+        36,
+        50
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Permutations and Combinations",
+      "questionCount": 9,
+      "startPage": 17,
+      "questionRange": [
+        51,
+        59
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Binomial Theorem",
+      "questionCount": 8,
+      "startPage": 19,
+      "questionRange": [
+        60,
+        67
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Sequences and Series",
+      "questionCount": 10,
+      "startPage": 21,
+      "questionRange": [
+        68,
+        77
+      ]
+    },
+    {
+      "index": 8,
+      "name": "Trigonometry",
+      "questionCount": 15,
+      "startPage": 24,
+      "questionRange": [
+        78,
+        92
+      ]
+    },
+    {
+      "index": 9,
+      "name": "Coordinate Geometry",
+      "questionCount": 16,
+      "startPage": 27,
+      "questionRange": [
+        93,
+        108
+      ]
+    },
+    {
+      "index": 10,
+      "name": "Conic Sections",
+      "questionCount": 10,
+      "startPage": 31,
+      "questionRange": [
+        109,
+        118
+      ]
+    },
+    {
+      "index": 11,
+      "name": "Vector Algebra",
+      "questionCount": 9,
+      "startPage": 33,
+      "questionRange": [
+        119,
+        127
+      ]
+    },
+    {
+      "index": 12,
+      "name": "Three Dimensional Geometry",
+      "questionCount": 10,
+      "startPage": 35,
+      "questionRange": [
+        128,
+        137
+      ]
+    },
+    {
+      "index": 13,
+      "name": "Limits, Continuity and Differentiability",
+      "questionCount": 14,
+      "startPage": 38,
+      "questionRange": [
+        138,
+        151
+      ]
+    },
+    {
+      "index": 14,
+      "name": "Applications of Derivatives",
+      "questionCount": 10,
+      "startPage": 42,
+      "questionRange": [
+        152,
+        161
+      ]
+    },
+    {
+      "index": 15,
+      "name": "Integral Calculus",
+      "questionCount": 15,
+      "startPage": 45,
+      "questionRange": [
+        162,
+        176
+      ]
+    },
+    {
+      "index": 16,
+      "name": "Differential Equations",
+      "questionCount": 10,
+      "startPage": 49,
+      "questionRange": [
+        177,
+        186
+      ]
+    },
+    {
+      "index": 17,
+      "name": "Statistics",
+      "questionCount": 6,
+      "startPage": 52,
+      "questionRange": [
+        187,
+        192
+      ]
+    },
+    {
+      "index": 18,
+      "name": "Probability",
+      "questionCount": 7,
+      "startPage": 54,
+      "questionRange": [
+        193,
+        199
+      ]
+    },
+    {
+      "index": 19,
+      "name": "Algebra and Inequalities",
+      "questionCount": 1,
+      "startPage": 56,
+      "questionRange": [
+        200,
+        200
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "2022-MATH-001",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 1,
+      "originalQuestionNumber": 29,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 4,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.2746,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-002",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 2,
+      "originalQuestionNumber": 35,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "31",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 4,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4682,
+          "width": 0.8387,
+          "height": 0.0995,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-003",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 3,
+      "originalQuestionNumber": 40,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "702",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 4,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5961,
+          "width": 0.8387,
+          "height": 0.1251,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-004",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 4,
+      "originalQuestionNumber": 23,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 4,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7497,
+          "width": 0.8387,
+          "height": 0.1043,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-005",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 5,
+      "originalQuestionNumber": 27,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 5,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1495,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-006",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 6,
+      "originalQuestionNumber": 28,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 5,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3431,
+          "width": 0.8387,
+          "height": 0.1836,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-007",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 7,
+      "originalQuestionNumber": 42,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 5,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5552,
+          "width": 0.8387,
+          "height": 0.1312,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-008",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 8,
+      "originalQuestionNumber": 24,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 5,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7482,
+          "width": 0.8387,
+          "height": 0.1452,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-009",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 9,
+      "originalQuestionNumber": 29,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 6,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1147,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-010",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 10,
+      "originalQuestionNumber": 38,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "7073",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 6,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3083,
+          "width": 0.8387,
+          "height": 0.122,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-011",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 11,
+      "originalQuestionNumber": 37,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "107",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 6,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4588,
+          "width": 0.8387,
+          "height": 0.111,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-012",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 12,
+      "originalQuestionNumber": 25,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 6,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5984,
+          "width": 0.8387,
+          "height": 0.1098,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-013",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 13,
+      "originalQuestionNumber": 29,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 6,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7367,
+          "width": 0.8387,
+          "height": 0.1544,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-014",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "topic": null,
+      "questionNumber": 14,
+      "originalQuestionNumber": 26,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 7,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1043,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-015",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 15,
+      "originalQuestionNumber": 24,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.0921,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-016",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 16,
+      "originalQuestionNumber": 23,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.2857,
+          "width": 0.8387,
+          "height": 0.1281,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-017",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 17,
+      "originalQuestionNumber": 25,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4424,
+          "width": 0.8387,
+          "height": 0.1324,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-018",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 18,
+      "originalQuestionNumber": 37,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "80",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6033,
+          "width": 0.8387,
+          "height": 0.1037,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-019",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 19,
+      "originalQuestionNumber": 41,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7355,
+          "width": 0.8387,
+          "height": 0.1184,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-020",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 20,
+      "originalQuestionNumber": 22,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1422,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-021",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 21,
+      "originalQuestionNumber": 26,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3358,
+          "width": 0.8387,
+          "height": 0.133,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-022",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 22,
+      "originalQuestionNumber": 37,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4973,
+          "width": 0.8387,
+          "height": 0.1037,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-023",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 23,
+      "originalQuestionNumber": 26,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6295,
+          "width": 0.8387,
+          "height": 0.1037,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-024",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 24,
+      "originalQuestionNumber": 21,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7617,
+          "width": 0.8387,
+          "height": 0.1037,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-025",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "topic": null,
+      "questionNumber": 25,
+      "originalQuestionNumber": 26,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.2434,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-026",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 26,
+      "originalQuestionNumber": 24,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 11,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.0848,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-027",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 27,
+      "originalQuestionNumber": 40,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 11,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.2784,
+          "width": 0.8387,
+          "height": 0.111,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-028",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 28,
+      "originalQuestionNumber": 24,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 11,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.418,
+          "width": 0.8387,
+          "height": 0.1117,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-029",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 29,
+      "originalQuestionNumber": 25,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 11,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5581,
+          "width": 0.8387,
+          "height": 0.133,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-030",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 30,
+      "originalQuestionNumber": 27,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 11,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7196,
+          "width": 0.8387,
+          "height": 0.1312,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-031",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 31,
+      "originalQuestionNumber": 23,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1098,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-032",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 32,
+      "originalQuestionNumber": 24,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3367,
+          "width": 0.8387,
+          "height": 0.1641,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-033",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 33,
+      "originalQuestionNumber": 22,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5293,
+          "width": 0.8387,
+          "height": 0.1098,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-034",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 34,
+      "originalQuestionNumber": 38,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "25",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6677,
+          "width": 0.8387,
+          "height": 0.1037,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-035",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations",
+      "topic": null,
+      "questionNumber": 35,
+      "originalQuestionNumber": 39,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "272",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7999,
+          "width": 0.8387,
+          "height": 0.1043,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-036",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 36,
+      "originalQuestionNumber": 24,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.2129,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-037",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 37,
+      "originalQuestionNumber": 26,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4065,
+          "width": 0.8387,
+          "height": 0.2312,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-038",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 38,
+      "originalQuestionNumber": 31,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6663,
+          "width": 0.8387,
+          "height": 0.2007,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-039",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 39,
+      "originalQuestionNumber": 37,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.0891,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-040",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 40,
+      "originalQuestionNumber": 43,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "414",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.2827,
+          "width": 0.8387,
+          "height": 0.0982,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-041",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 41,
+      "originalQuestionNumber": 39,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "180",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4094,
+          "width": 0.8387,
+          "height": 0.1031,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-042",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 42,
+      "originalQuestionNumber": 27,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.541,
+          "width": 0.8387,
+          "height": 0.1477,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-043",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 43,
+      "originalQuestionNumber": 39,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "50",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7505,
+          "width": 0.8387,
+          "height": 0.111,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-044",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 44,
+      "originalQuestionNumber": 23,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1666,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-045",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 45,
+      "originalQuestionNumber": 24,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3602,
+          "width": 0.8387,
+          "height": 0.1885,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-046",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 46,
+      "originalQuestionNumber": 27,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5772,
+          "width": 0.8387,
+          "height": 0.1592,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-047",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 47,
+      "originalQuestionNumber": 43,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "5376",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.765,
+          "width": 0.8387,
+          "height": 0.1037,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-048",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 48,
+      "originalQuestionNumber": 27,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.205,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-049",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 49,
+      "originalQuestionNumber": 24,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3986,
+          "width": 0.8387,
+          "height": 0.1666,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-050",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "topic": null,
+      "questionNumber": 50,
+      "originalQuestionNumber": 36,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "17",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5937,
+          "width": 0.8387,
+          "height": 0.1153,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-051",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "topic": null,
+      "questionNumber": 51,
+      "originalQuestionNumber": 24,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.13,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-052",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "topic": null,
+      "questionNumber": 52,
+      "originalQuestionNumber": 40,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1086",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3236,
+          "width": 0.8387,
+          "height": 0.111,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-053",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "topic": null,
+      "questionNumber": 53,
+      "originalQuestionNumber": 38,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "56",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4631,
+          "width": 0.8387,
+          "height": 0.111,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-054",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "topic": null,
+      "questionNumber": 54,
+      "originalQuestionNumber": 36,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "40",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6027,
+          "width": 0.8387,
+          "height": 0.1208,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-055",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "topic": null,
+      "questionNumber": 55,
+      "originalQuestionNumber": 49,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "37",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.752,
+          "width": 0.8387,
+          "height": 0.111,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-056",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "topic": null,
+      "questionNumber": 56,
+      "originalQuestionNumber": 41,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "18915",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1184,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-057",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "topic": null,
+      "questionNumber": 57,
+      "originalQuestionNumber": 34,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1120",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.312,
+          "width": 0.8387,
+          "height": 0.1098,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-058",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "topic": null,
+      "questionNumber": 58,
+      "originalQuestionNumber": 21,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4836,
+          "width": 0.8387,
+          "height": 0.1153,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-059",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "topic": null,
+      "questionNumber": 59,
+      "originalQuestionNumber": 40,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "180",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6274,
+          "width": 0.8387,
+          "height": 0.1043,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-060",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "topic": null,
+      "questionNumber": 60,
+      "originalQuestionNumber": 41,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 19,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1037,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-061",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "topic": null,
+      "questionNumber": 61,
+      "originalQuestionNumber": 32,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 19,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.2973,
+          "width": 0.8387,
+          "height": 0.1306,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-062",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "topic": null,
+      "questionNumber": 62,
+      "originalQuestionNumber": 40,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "83",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 19,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4564,
+          "width": 0.8387,
+          "height": 0.1031,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-063",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "topic": null,
+      "questionNumber": 63,
+      "originalQuestionNumber": 39,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "5",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 19,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.588,
+          "width": 0.8387,
+          "height": 0.1117,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-064",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "topic": null,
+      "questionNumber": 64,
+      "originalQuestionNumber": 35,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "24",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 19,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7614,
+          "width": 0.8387,
+          "height": 0.1043,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-065",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "topic": null,
+      "questionNumber": 65,
+      "originalQuestionNumber": 38,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6006",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1031,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-066",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "topic": null,
+      "questionNumber": 66,
+      "originalQuestionNumber": 42,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "84",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.2967,
+          "width": 0.8387,
+          "height": 0.1117,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-067",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "topic": null,
+      "questionNumber": 67,
+      "originalQuestionNumber": 38,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "34",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4369,
+          "width": 0.8387,
+          "height": 0.1178,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-068",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 68,
+      "originalQuestionNumber": 24,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1202,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-069",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 69,
+      "originalQuestionNumber": 26,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3138,
+          "width": 0.8387,
+          "height": 0.1098,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-070",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 70,
+      "originalQuestionNumber": 27,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4521,
+          "width": 0.8387,
+          "height": 0.1159,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-071",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 71,
+      "originalQuestionNumber": 31,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5966,
+          "width": 0.8387,
+          "height": 0.1263,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-072",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 72,
+      "originalQuestionNumber": 36,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1501,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-073",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 73,
+      "originalQuestionNumber": 29,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3437,
+          "width": 0.8387,
+          "height": 0.1239,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-074",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 74,
+      "originalQuestionNumber": 39,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "38",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4961,
+          "width": 0.8387,
+          "height": 0.1123,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-075",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 75,
+      "originalQuestionNumber": 28,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6368,
+          "width": 0.8387,
+          "height": 0.1281,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-076",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 76,
+      "originalQuestionNumber": 38,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "53",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7935,
+          "width": 0.8387,
+          "height": 0.1043,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-077",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "topic": null,
+      "questionNumber": 77,
+      "originalQuestionNumber": 35,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "57",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1196,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-078",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 78,
+      "originalQuestionNumber": 36,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1214,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-079",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 79,
+      "originalQuestionNumber": 38,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.315,
+          "width": 0.8387,
+          "height": 0.1281,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-080",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 80,
+      "originalQuestionNumber": 40,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4717,
+          "width": 0.8387,
+          "height": 0.1385,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-081",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 81,
+      "originalQuestionNumber": 25,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6387,
+          "width": 0.8387,
+          "height": 0.1135,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-082",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 82,
+      "originalQuestionNumber": 35,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7807,
+          "width": 0.8387,
+          "height": 0.1141,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-083",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 83,
+      "originalQuestionNumber": 37,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "80",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1043,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-084",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 84,
+      "originalQuestionNumber": 33,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.2979,
+          "width": 0.8387,
+          "height": 0.1373,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-085",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 85,
+      "originalQuestionNumber": 33,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4637,
+          "width": 0.8387,
+          "height": 0.1178,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-086",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 86,
+      "originalQuestionNumber": 22,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.61,
+          "width": 0.8387,
+          "height": 0.1202,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-087",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 87,
+      "originalQuestionNumber": 28,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.792,
+          "width": 0.8387,
+          "height": 0.1269,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-088",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 88,
+      "originalQuestionNumber": 24,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1293,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-089",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 89,
+      "originalQuestionNumber": 38,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "12",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.323,
+          "width": 0.8387,
+          "height": 0.1263,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-090",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 90,
+      "originalQuestionNumber": 26,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4778,
+          "width": 0.8387,
+          "height": 0.1098,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-091",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 91,
+      "originalQuestionNumber": 45,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "130",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6161,
+          "width": 0.8387,
+          "height": 0.1098,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-092",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "topic": null,
+      "questionNumber": 92,
+      "originalQuestionNumber": 27,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7544,
+          "width": 0.8387,
+          "height": 0.1074,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-093",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 93,
+      "originalQuestionNumber": 29,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1068,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-094",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 94,
+      "originalQuestionNumber": 30,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3004,
+          "width": 0.8387,
+          "height": 0.1068,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-095",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 95,
+      "originalQuestionNumber": 28,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4357,
+          "width": 0.8387,
+          "height": 0.111,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-096",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 96,
+      "originalQuestionNumber": 28,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5752,
+          "width": 0.8387,
+          "height": 0.1117,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-097",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 97,
+      "originalQuestionNumber": 22,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7154,
+          "width": 0.8387,
+          "height": 0.18,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-098",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 98,
+      "originalQuestionNumber": 30,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1397,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-099",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 99,
+      "originalQuestionNumber": 40,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3333,
+          "width": 0.8387,
+          "height": 0.108,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-100",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 100,
+      "originalQuestionNumber": 29,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4698,
+          "width": 0.8387,
+          "height": 0.1129,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-101",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 101,
+      "originalQuestionNumber": 29,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6112,
+          "width": 0.8387,
+          "height": 0.1098,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-102",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 102,
+      "originalQuestionNumber": 30,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7828,
+          "width": 0.8387,
+          "height": 0.1043,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-103",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 103,
+      "originalQuestionNumber": 46,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "12",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 29,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1123,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-104",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 104,
+      "originalQuestionNumber": 40,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 29,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3059,
+          "width": 0.8387,
+          "height": 0.1043,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-105",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 105,
+      "originalQuestionNumber": 33,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 29,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4387,
+          "width": 0.8387,
+          "height": 0.0995,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-106",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 106,
+      "originalQuestionNumber": 31,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 29,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5667,
+          "width": 0.8387,
+          "height": 0.133,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-107",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 107,
+      "originalQuestionNumber": 45,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "153",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 29,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7282,
+          "width": 0.8387,
+          "height": 0.111,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-108",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": null,
+      "questionNumber": 108,
+      "originalQuestionNumber": 30,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 30,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.3478,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-109",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 109,
+      "originalQuestionNumber": 36,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 31,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1165,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-110",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 110,
+      "originalQuestionNumber": 44,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "42",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 31,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3101,
+          "width": 0.8387,
+          "height": 0.0982,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-111",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 111,
+      "originalQuestionNumber": 43,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "10",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 31,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4369,
+          "width": 0.8387,
+          "height": 0.1117,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-112",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 112,
+      "originalQuestionNumber": 30,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 31,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.577,
+          "width": 0.8387,
+          "height": 0.1415,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-113",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 113,
+      "originalQuestionNumber": 37,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 31,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7471,
+          "width": 0.8387,
+          "height": 0.133,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-114",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 114,
+      "originalQuestionNumber": 32,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 32,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1739,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-115",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 115,
+      "originalQuestionNumber": 44,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "75",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 32,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3675,
+          "width": 0.8387,
+          "height": 0.1123,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-116",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 116,
+      "originalQuestionNumber": 31,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 32,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5083,
+          "width": 0.8387,
+          "height": 0.1062,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-117",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 117,
+      "originalQuestionNumber": 36,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 32,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6429,
+          "width": 0.8387,
+          "height": 0.147,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-118",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "topic": null,
+      "questionNumber": 118,
+      "originalQuestionNumber": 40,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "72",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 32,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.8185,
+          "width": 0.8387,
+          "height": 0.1043,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-119",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 119,
+      "originalQuestionNumber": 23,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 33,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1269,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-120",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 120,
+      "originalQuestionNumber": 32,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 33,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3205,
+          "width": 0.8387,
+          "height": 0.1501,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-121",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 121,
+      "originalQuestionNumber": 34,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 33,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4991,
+          "width": 0.8387,
+          "height": 0.1586,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-122",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 122,
+      "originalQuestionNumber": 32,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 33,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6863,
+          "width": 0.8387,
+          "height": 0.1147,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-123",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 123,
+      "originalQuestionNumber": 33,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1245,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-124",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 124,
+      "originalQuestionNumber": 35,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3181,
+          "width": 0.8387,
+          "height": 0.1226,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-125",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 125,
+      "originalQuestionNumber": 34,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5025,
+          "width": 0.8387,
+          "height": 0.13,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-126",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 126,
+      "originalQuestionNumber": 27,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6609,
+          "width": 0.8387,
+          "height": 0.111,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-127",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "topic": null,
+      "questionNumber": 127,
+      "originalQuestionNumber": 36,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.8005,
+          "width": 0.8387,
+          "height": 0.1153,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-128",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 128,
+      "originalQuestionNumber": 45,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "51",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 35,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1086,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-129",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 129,
+      "originalQuestionNumber": 33,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 35,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3022,
+          "width": 0.8387,
+          "height": 0.1123,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-130",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 130,
+      "originalQuestionNumber": 31,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 35,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.443,
+          "width": 0.8387,
+          "height": 0.1165,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-131",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 131,
+      "originalQuestionNumber": 43,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 35,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.588,
+          "width": 0.8387,
+          "height": 0.1574,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-132",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 132,
+      "originalQuestionNumber": 30,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 35,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7739,
+          "width": 0.8387,
+          "height": 0.1409,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-133",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 133,
+      "originalQuestionNumber": 44,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "118",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 36,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1361,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-134",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 134,
+      "originalQuestionNumber": 43,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "75",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 36,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3297,
+          "width": 0.8387,
+          "height": 0.1275,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-135",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 135,
+      "originalQuestionNumber": 39,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "450",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 36,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4857,
+          "width": 0.8387,
+          "height": 0.1031,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-136",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 136,
+      "originalQuestionNumber": 27,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 36,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6173,
+          "width": 0.8387,
+          "height": 0.2038,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-137",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Three Dimensional Geometry",
+      "topic": null,
+      "questionNumber": 137,
+      "originalQuestionNumber": 33,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 37,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1037,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-138",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 138,
+      "originalQuestionNumber": 26,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 38,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1721,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-139",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 139,
+      "originalQuestionNumber": 27,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 38,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3657,
+          "width": 0.8387,
+          "height": 0.1379,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-140",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 140,
+      "originalQuestionNumber": 27,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 38,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5321,
+          "width": 0.8387,
+          "height": 0.1117,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-141",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 141,
+      "originalQuestionNumber": 28,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 38,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6722,
+          "width": 0.8387,
+          "height": 0.1098,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-142",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 142,
+      "originalQuestionNumber": 22,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 39,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.2471,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-143",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 143,
+      "originalQuestionNumber": 26,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 39,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4407,
+          "width": 0.8387,
+          "height": 0.1556,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-144",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 144,
+      "originalQuestionNumber": 38,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "62",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 39,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6248,
+          "width": 0.8387,
+          "height": 0.1037,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-145",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 145,
+      "originalQuestionNumber": 39,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "7",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 39,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.757,
+          "width": 0.8387,
+          "height": 0.1464,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-146",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 146,
+      "originalQuestionNumber": 42,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "18",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 40,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1098,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-147",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 147,
+      "originalQuestionNumber": 37,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 40,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3367,
+          "width": 0.8387,
+          "height": 0.2337,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-148",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 148,
+      "originalQuestionNumber": 25,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 40,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5989,
+          "width": 0.8387,
+          "height": 0.1178,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-149",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 149,
+      "originalQuestionNumber": 39,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "79",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 40,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7451,
+          "width": 0.8387,
+          "height": 0.1043,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-150",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 150,
+      "originalQuestionNumber": 40,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 41,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.111,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-151",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Limits, Continuity and Differentiability",
+      "topic": null,
+      "questionNumber": 151,
+      "originalQuestionNumber": 25,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 41,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3047,
+          "width": 0.8387,
+          "height": 0.1037,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-152",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 152,
+      "originalQuestionNumber": 24,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 42,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1226,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-153",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 153,
+      "originalQuestionNumber": 29,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 42,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3162,
+          "width": 0.8387,
+          "height": 0.1098,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-154",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 154,
+      "originalQuestionNumber": 30,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 42,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4546,
+          "width": 0.8387,
+          "height": 0.1452,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-155",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 155,
+      "originalQuestionNumber": 25,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 42,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6283,
+          "width": 0.8387,
+          "height": 0.1275,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-156",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 156,
+      "originalQuestionNumber": 27,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 42,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7843,
+          "width": 0.8387,
+          "height": 0.1184,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-157",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 157,
+      "originalQuestionNumber": 26,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 43,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1178,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-158",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 158,
+      "originalQuestionNumber": 23,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 43,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3114,
+          "width": 0.8387,
+          "height": 0.1123,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Prompt contains a blank line but includes MCQ options (A)-(D); official answer key is C. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-159",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 159,
+      "originalQuestionNumber": 40,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "27",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 43,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4521,
+          "width": 0.8387,
+          "height": 0.3459,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-160",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 160,
+      "originalQuestionNumber": 27,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 44,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1495,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-161",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "topic": null,
+      "questionNumber": 161,
+      "originalQuestionNumber": 23,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 44,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3431,
+          "width": 0.8387,
+          "height": 0.133,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-162",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 162,
+      "originalQuestionNumber": 42,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "19",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 45,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1117,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-163",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 163,
+      "originalQuestionNumber": 36,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 45,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3053,
+          "width": 0.8387,
+          "height": 0.111,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-164",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 164,
+      "originalQuestionNumber": 28,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 45,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4448,
+          "width": 0.8387,
+          "height": 0.1342,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-165",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 165,
+      "originalQuestionNumber": 30,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 45,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6075,
+          "width": 0.8387,
+          "height": 0.1361,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-166",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 166,
+      "originalQuestionNumber": 35,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "21",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 45,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7721,
+          "width": 0.8387,
+          "height": 0.1117,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-167",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 167,
+      "originalQuestionNumber": 27,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 46,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.13,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-168",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 168,
+      "originalQuestionNumber": 28,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 46,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3236,
+          "width": 0.8387,
+          "height": 0.1611,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-169",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 169,
+      "originalQuestionNumber": 41,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 46,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5131,
+          "width": 0.8387,
+          "height": 0.1037,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-170",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 170,
+      "originalQuestionNumber": 34,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 46,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6786,
+          "width": 0.8387,
+          "height": 0.1147,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-171",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 171,
+      "originalQuestionNumber": 39,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "26",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1117,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-172",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 172,
+      "originalQuestionNumber": 32,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3053,
+          "width": 0.8387,
+          "height": 0.2074,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-173",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 173,
+      "originalQuestionNumber": 35,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5412,
+          "width": 0.8387,
+          "height": 0.1287,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-174",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 174,
+      "originalQuestionNumber": 28,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6985,
+          "width": 0.8387,
+          "height": 0.1129,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-175",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 175,
+      "originalQuestionNumber": 39,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "104",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.8398,
+          "width": 0.8387,
+          "height": 0.0848,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-176",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "topic": null,
+      "questionNumber": 176,
+      "originalQuestionNumber": 29,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 48,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1104,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-177",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 177,
+      "originalQuestionNumber": 33,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 49,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1409,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-178",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 178,
+      "originalQuestionNumber": 36,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 49,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3346,
+          "width": 0.8387,
+          "height": 0.1361,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-179",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 179,
+      "originalQuestionNumber": 43,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "320",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 49,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4991,
+          "width": 0.8387,
+          "height": 0.119,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-180",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 180,
+      "originalQuestionNumber": 38,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "90",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 49,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6466,
+          "width": 0.8387,
+          "height": 0.1428,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-181",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 181,
+      "originalQuestionNumber": 32,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 50,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1653,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-182",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 182,
+      "originalQuestionNumber": 32,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 50,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.359,
+          "width": 0.8387,
+          "height": 0.1281,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-183",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 183,
+      "originalQuestionNumber": 34,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 50,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.5488,
+          "width": 0.8387,
+          "height": 0.1464,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-184",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 184,
+      "originalQuestionNumber": 29,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 50,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7238,
+          "width": 0.8387,
+          "height": 0.122,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-185",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 185,
+      "originalQuestionNumber": 31,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 51,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.194,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-186",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "topic": null,
+      "questionNumber": 186,
+      "originalQuestionNumber": 37,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 51,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3876,
+          "width": 0.8387,
+          "height": 0.1074,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-187",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "topic": null,
+      "questionNumber": 187,
+      "originalQuestionNumber": 35,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 52,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1239,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-188",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "topic": null,
+      "questionNumber": 188,
+      "originalQuestionNumber": 36,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 52,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.3175,
+          "width": 0.8387,
+          "height": 0.1287,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-189",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "topic": null,
+      "questionNumber": 189,
+      "originalQuestionNumber": 34,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 52,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4747,
+          "width": 0.8387,
+          "height": 0.1037,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-190",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "topic": null,
+      "questionNumber": 190,
+      "originalQuestionNumber": 40,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 52,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6402,
+          "width": 0.8387,
+          "height": 0.1117,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-191",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "topic": null,
+      "questionNumber": 191,
+      "originalQuestionNumber": 43,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "50",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 52,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.7804,
+          "width": 0.8387,
+          "height": 0.1293,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-192",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "topic": null,
+      "questionNumber": 192,
+      "originalQuestionNumber": 38,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "56",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 53,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1043,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-193",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": null,
+      "questionNumber": 193,
+      "originalQuestionNumber": 33,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 54,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.086,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-194",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": null,
+      "questionNumber": 194,
+      "originalQuestionNumber": 34,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 54,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.2796,
+          "width": 0.8387,
+          "height": 0.1281,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-195",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": null,
+      "questionNumber": 195,
+      "originalQuestionNumber": 34,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 54,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4363,
+          "width": 0.8387,
+          "height": 0.1037,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-196",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": null,
+      "questionNumber": 196,
+      "originalQuestionNumber": 33,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 54,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.6018,
+          "width": 0.8387,
+          "height": 0.1647,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-197",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": null,
+      "questionNumber": 197,
+      "originalQuestionNumber": 30,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 55,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1544,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-198",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": null,
+      "questionNumber": 198,
+      "originalQuestionNumber": 35,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 55,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.348,
+          "width": 0.8387,
+          "height": 0.1098,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-199",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": null,
+      "questionNumber": 199,
+      "originalQuestionNumber": 34,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 55,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.4863,
+          "width": 0.8387,
+          "height": 0.1849,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-MATH-200",
+      "year": 2022,
+      "subject": "Mathematics",
+      "chapter": "Algebra and Inequalities",
+      "topic": null,
+      "questionNumber": 200,
+      "originalQuestionNumber": 25,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Mathematics_Top_200_2022_0b7f4efb.pdf",
+        "sourcePage": 56,
+        "cropBox": {
+          "x": 0.0806,
+          "y": 0.1651,
+          "width": 0.8387,
+          "height": 0.1037,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    }
+  ]
+}

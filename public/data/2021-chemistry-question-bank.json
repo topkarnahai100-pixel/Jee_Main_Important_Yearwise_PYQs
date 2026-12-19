@@ -1,0 +1,6327 @@
+{
+  "document": {
+    "title": "Top 200 Chemistry Questions of JEE Main 2021",
+    "subject": "Chemistry",
+    "year": 2021,
+    "totalQuestions": 200,
+    "totalPages": 95,
+    "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+    "sessions": [
+      "AUG",
+      "FEB",
+      "JUL",
+      "MAR",
+      "SEP"
+    ],
+    "examDates": [
+      "2021-02-24",
+      "2021-02-25",
+      "2021-02-26",
+      "2021-03-16",
+      "2021-03-17",
+      "2021-03-18",
+      "2021-07-20",
+      "2021-07-22",
+      "2021-07-25",
+      "2021-07-27",
+      "2021-08-26",
+      "2021-08-27",
+      "2021-08-31",
+      "2021-09-01"
+    ],
+    "sections": {
+      "Physical Chemistry": 70,
+      "Organic Chemistry": 75,
+      "Inorganic Chemistry": 55
+    },
+    "answerKeyPage": 94,
+    "answerKeyPages": [
+      94,
+      95
+    ],
+    "cropCoordinateSystem": "normalized_top_left",
+    "extractionNotes": "All 200 questions extracted in original PDF order across Physical (70), Organic (75), and Inorganic (55) Chemistry. Exact normalized top-left cropBox coordinates extracted directly from PDF image transforms (200/200 verified, zero overlaps). Text transcription is omitted; questions render crisply via PDF.js crop panels."
+  },
+  "chapters": [
+    {
+      "index": 1,
+      "name": "Some Basic Concepts and Stoichiometry",
+      "section": "Physical Chemistry",
+      "questionCount": 5,
+      "startPage": 7,
+      "questionRange": [
+        1,
+        5
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Atomic Structure",
+      "section": "Physical Chemistry",
+      "questionCount": 10,
+      "startPage": 8,
+      "questionRange": [
+        6,
+        15
+      ]
+    },
+    {
+      "index": 3,
+      "name": "States of Matter",
+      "section": "Physical Chemistry",
+      "questionCount": 2,
+      "startPage": 12,
+      "questionRange": [
+        16,
+        17
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Thermodynamics",
+      "section": "Physical Chemistry",
+      "questionCount": 9,
+      "startPage": 13,
+      "questionRange": [
+        18,
+        26
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Equilibrium",
+      "section": "Physical Chemistry",
+      "questionCount": 11,
+      "startPage": 16,
+      "questionRange": [
+        27,
+        37
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Redox Reactions",
+      "section": "Physical Chemistry",
+      "questionCount": 8,
+      "startPage": 20,
+      "questionRange": [
+        38,
+        45
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Solutions",
+      "section": "Physical Chemistry",
+      "questionCount": 10,
+      "startPage": 22,
+      "questionRange": [
+        46,
+        55
+      ]
+    },
+    {
+      "index": 8,
+      "name": "Electrochemistry",
+      "section": "Physical Chemistry",
+      "questionCount": 8,
+      "startPage": 25,
+      "questionRange": [
+        56,
+        63
+      ]
+    },
+    {
+      "index": 9,
+      "name": "Chemical Kinetics",
+      "section": "Physical Chemistry",
+      "questionCount": 7,
+      "startPage": 27,
+      "questionRange": [
+        64,
+        70
+      ]
+    },
+    {
+      "index": 10,
+      "name": "General Organic Chemistry",
+      "section": "Organic Chemistry",
+      "questionCount": 22,
+      "startPage": 32,
+      "questionRange": [
+        71,
+        92
+      ]
+    },
+    {
+      "index": 11,
+      "name": "Hydrocarbons",
+      "section": "Organic Chemistry",
+      "questionCount": 8,
+      "startPage": 43,
+      "questionRange": [
+        93,
+        100
+      ]
+    },
+    {
+      "index": 12,
+      "name": "Haloalkanes and Haloarenes",
+      "section": "Organic Chemistry",
+      "questionCount": 8,
+      "startPage": 48,
+      "questionRange": [
+        101,
+        108
+      ]
+    },
+    {
+      "index": 13,
+      "name": "Alcohols, Phenols and Ethers",
+      "section": "Organic Chemistry",
+      "questionCount": 7,
+      "startPage": 52,
+      "questionRange": [
+        109,
+        115
+      ]
+    },
+    {
+      "index": 14,
+      "name": "Aldehydes, Ketones and Carboxylic Acids",
+      "section": "Organic Chemistry",
+      "questionCount": 8,
+      "startPage": 55,
+      "questionRange": [
+        116,
+        123
+      ]
+    },
+    {
+      "index": 15,
+      "name": "Amines",
+      "section": "Organic Chemistry",
+      "questionCount": 10,
+      "startPage": 59,
+      "questionRange": [
+        124,
+        133
+      ]
+    },
+    {
+      "index": 16,
+      "name": "Biomolecules and Polymers",
+      "section": "Organic Chemistry",
+      "questionCount": 8,
+      "startPage": 62,
+      "questionRange": [
+        134,
+        141
+      ]
+    },
+    {
+      "index": 17,
+      "name": "Purification and Characterisation",
+      "section": "Organic Chemistry",
+      "questionCount": 4,
+      "startPage": 66,
+      "questionRange": [
+        142,
+        145
+      ]
+    },
+    {
+      "index": 18,
+      "name": "Classification and Periodicity",
+      "section": "Inorganic Chemistry",
+      "questionCount": 5,
+      "startPage": 70,
+      "questionRange": [
+        146,
+        150
+      ]
+    },
+    {
+      "index": 19,
+      "name": "Chemical Bonding",
+      "section": "Inorganic Chemistry",
+      "questionCount": 10,
+      "startPage": 71,
+      "questionRange": [
+        151,
+        160
+      ]
+    },
+    {
+      "index": 20,
+      "name": "s Block Elements",
+      "section": "Inorganic Chemistry",
+      "questionCount": 5,
+      "startPage": 75,
+      "questionRange": [
+        161,
+        165
+      ]
+    },
+    {
+      "index": 21,
+      "name": "p Block Elements",
+      "section": "Inorganic Chemistry",
+      "questionCount": 10,
+      "startPage": 77,
+      "questionRange": [
+        166,
+        175
+      ]
+    },
+    {
+      "index": 22,
+      "name": "d and f Block Elements",
+      "section": "Inorganic Chemistry",
+      "questionCount": 8,
+      "startPage": 81,
+      "questionRange": [
+        176,
+        183
+      ]
+    },
+    {
+      "index": 23,
+      "name": "Coordination Compounds",
+      "section": "Inorganic Chemistry",
+      "questionCount": 12,
+      "startPage": 86,
+      "questionRange": [
+        184,
+        195
+      ]
+    },
+    {
+      "index": 24,
+      "name": "General Principles and Processes of Isolation of Metals",
+      "section": "Inorganic Chemistry",
+      "questionCount": 1,
+      "startPage": 89,
+      "questionRange": [
+        196,
+        196
+      ]
+    },
+    {
+      "index": 25,
+      "name": "Practical Chemistry and Salt Analysis",
+      "section": "Inorganic Chemistry",
+      "questionCount": 4,
+      "startPage": 90,
+      "questionRange": [
+        197,
+        200
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "2021-CHEM-001",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 1,
+      "originalQuestionNumber": 25,
+      "examDate": "2021-02-26",
+      "session": "FEB",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "13",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 7,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.1667,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-002",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 2,
+      "originalQuestionNumber": 24,
+      "examDate": "2021-03-18",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "18",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 7,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3175,
+          "width": 0.8067,
+          "height": 0.1066,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-003",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 3,
+      "originalQuestionNumber": 21,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1396",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 7,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4576,
+          "width": 0.8067,
+          "height": 0.1541,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-004",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 4,
+      "originalQuestionNumber": 18,
+      "examDate": "2021-08-27",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1125",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 7,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6451,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-005",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 5,
+      "originalQuestionNumber": 18,
+      "examDate": "2021-08-31",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3145,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-006",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 6,
+      "originalQuestionNumber": 4,
+      "examDate": "2021-02-24",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-007",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 7,
+      "originalQuestionNumber": 23,
+      "examDate": "2021-02-25",
+      "session": "FEB",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2116,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-008",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 8,
+      "originalQuestionNumber": 21,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "9",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3297,
+          "width": 0.8067,
+          "height": 0.1509,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-009",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 9,
+      "originalQuestionNumber": 9,
+      "examDate": "2021-03-18",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5141,
+          "width": 0.8067,
+          "height": 0.2723,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-010",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 10,
+      "originalQuestionNumber": 14,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "0",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.8198,
+          "width": 0.8067,
+          "height": 0.095,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-011",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 11,
+      "originalQuestionNumber": 18,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 11,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.182,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-012",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 12,
+      "originalQuestionNumber": 6,
+      "examDate": "2021-07-22",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 11,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3002,
+          "width": 0.8067,
+          "height": 0.3572,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-013",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 13,
+      "originalQuestionNumber": 10,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3024,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-014",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 14,
+      "originalQuestionNumber": 19,
+      "examDate": "2021-08-27",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "50",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4205,
+          "width": 0.8067,
+          "height": 0.1288,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-015",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 15,
+      "originalQuestionNumber": 20,
+      "examDate": "2021-09-01",
+      "session": "SEP",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5827,
+          "width": 0.8067,
+          "height": 0.0971,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-016",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "States of Matter",
+      "topic": "Physical Chemistry",
+      "questionNumber": 16,
+      "originalQuestionNumber": 22,
+      "examDate": "2021-02-26",
+      "session": "FEB",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "72 to 75",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7495,
+          "width": 0.8067,
+          "height": 0.1409,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Accepted numerical range in source PDF official key (72 to 75). Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-017",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "States of Matter",
+      "topic": "Physical Chemistry",
+      "questionNumber": 17,
+      "originalQuestionNumber": 17,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2218",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1293,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-018",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 18,
+      "originalQuestionNumber": 4,
+      "examDate": "2021-02-24",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2836,
+          "width": 0.8067,
+          "height": 0.1187,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-019",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 19,
+      "originalQuestionNumber": 17,
+      "examDate": "2021-02-25",
+      "session": "FEB",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "5576",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4358,
+          "width": 0.8067,
+          "height": 0.1018,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-020",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 20,
+      "originalQuestionNumber": 7,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5287,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-021",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 21,
+      "originalQuestionNumber": 21,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "230",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6468,
+          "width": 0.8067,
+          "height": 0.1826,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-022",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 22,
+      "originalQuestionNumber": 16,
+      "examDate": "2021-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "50",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-023",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 23,
+      "originalQuestionNumber": 21,
+      "examDate": "2021-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "101",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2121,
+          "width": 0.8067,
+          "height": 0.1704,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-024",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 24,
+      "originalQuestionNumber": 13,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "82",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.416,
+          "width": 0.8067,
+          "height": 0.2248,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-025",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 25,
+      "originalQuestionNumber": 14,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "38",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6742,
+          "width": 0.8067,
+          "height": 0.1346,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-026",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 26,
+      "originalQuestionNumber": 9,
+      "examDate": "2021-08-31",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3984,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-027",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 27,
+      "originalQuestionNumber": 15,
+      "examDate": "2021-02-24",
+      "session": "FEB",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5527,
+          "width": 0.8067,
+          "height": 0.315,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-028",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 28,
+      "originalQuestionNumber": 17,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "20",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1161,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-029",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 29,
+      "originalQuestionNumber": 19,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2342,
+          "width": 0.8067,
+          "height": 0.1156,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-030",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 30,
+      "originalQuestionNumber": 19,
+      "examDate": "2021-03-18",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2 or 166",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3832,
+          "width": 0.8067,
+          "height": 0.1683,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Dual accepted answer in source PDF official key (2 or 166). Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-031",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 31,
+      "originalQuestionNumber": 4,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.585,
+          "width": 0.8067,
+          "height": 0.2295,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-032",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 32,
+      "originalQuestionNumber": 16,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "172",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1504,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-033",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 33,
+      "originalQuestionNumber": 16,
+      "examDate": "2021-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "0",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2685,
+          "width": 0.8067,
+          "height": 0.2628,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-034",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 34,
+      "originalQuestionNumber": 5,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5648,
+          "width": 0.8067,
+          "height": 0.1351,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-035",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 35,
+      "originalQuestionNumber": 9,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 19,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5029,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-036",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 36,
+      "originalQuestionNumber": 20,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "0",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 19,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.621,
+          "width": 0.8067,
+          "height": 0.2063,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-037",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 37,
+      "originalQuestionNumber": 17,
+      "examDate": "2021-08-31",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6021",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-038",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 38,
+      "originalQuestionNumber": 2,
+      "examDate": "2021-02-24",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2478,
+          "width": 0.8067,
+          "height": 0.4047,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-039",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 39,
+      "originalQuestionNumber": 5,
+      "examDate": "2021-02-26",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2728,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-040",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 40,
+      "originalQuestionNumber": 18,
+      "examDate": "2021-02-26",
+      "session": "FEB",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3909,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-041",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 41,
+      "originalQuestionNumber": 14,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5173,
+          "width": 0.8067,
+          "height": 0.2058,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-042",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 42,
+      "originalQuestionNumber": 23,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7565,
+          "width": 0.8067,
+          "height": 0.1003,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-043",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 43,
+      "originalQuestionNumber": 22,
+      "examDate": "2021-08-27",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "316",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1383,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-044",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 44,
+      "originalQuestionNumber": 2,
+      "examDate": "2021-08-31",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2564,
+          "width": 0.8067,
+          "height": 0.5044,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-045",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 45,
+      "originalQuestionNumber": 17,
+      "examDate": "2021-09-01",
+      "session": "SEP",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7943,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-046",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 46,
+      "originalQuestionNumber": 1,
+      "examDate": "2021-02-25",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1055,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-047",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 47,
+      "originalQuestionNumber": 15,
+      "examDate": "2021-02-25",
+      "session": "FEB",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2237,
+          "width": 0.8067,
+          "height": 0.1578,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-048",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 48,
+      "originalQuestionNumber": 19,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "85",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4149,
+          "width": 0.8067,
+          "height": 0.0981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-049",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 49,
+      "originalQuestionNumber": 15,
+      "examDate": "2021-03-18",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "50",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5465,
+          "width": 0.8067,
+          "height": 0.1947,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-050",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 50,
+      "originalQuestionNumber": 16,
+      "examDate": "2021-03-18",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "10",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7747,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-051",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 51,
+      "originalQuestionNumber": 21,
+      "examDate": "2021-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1018,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-052",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 52,
+      "originalQuestionNumber": 13,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "182",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.22,
+          "width": 0.8067,
+          "height": 0.0971,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-053",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 53,
+      "originalQuestionNumber": 21,
+      "examDate": "2021-08-27",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3505,
+          "width": 0.8067,
+          "height": 0.1351,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-054",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 54,
+      "originalQuestionNumber": 11,
+      "examDate": "2021-08-31",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5191,
+          "width": 0.8067,
+          "height": 0.2865,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-055",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 55,
+      "originalQuestionNumber": 19,
+      "examDate": "2021-08-31",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "13",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.8391,
+          "width": 0.8067,
+          "height": 0.095,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-056",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 56,
+      "originalQuestionNumber": 1,
+      "examDate": "2021-02-24",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-057",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 57,
+      "originalQuestionNumber": 13,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "57",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2437,
+          "width": 0.8067,
+          "height": 0.0971,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-058",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 58,
+      "originalQuestionNumber": 24,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3742,
+          "width": 0.8067,
+          "height": 0.3108,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-059",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 59,
+      "originalQuestionNumber": 17,
+      "examDate": "2021-07-22",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7185,
+          "width": 0.8067,
+          "height": 0.1921,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-060",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 60,
+      "originalQuestionNumber": 15,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "12",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.0992,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-061",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 61,
+      "originalQuestionNumber": 6,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.2173,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-062",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 62,
+      "originalQuestionNumber": 18,
+      "examDate": "2021-08-27",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "760",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.0971,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-063",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 63,
+      "originalQuestionNumber": 5,
+      "examDate": "2021-08-31",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 27,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.2152,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-064",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 64,
+      "originalQuestionNumber": 23,
+      "examDate": "2021-02-25",
+      "session": "FEB",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "526",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0912,
+          "width": 0.8067,
+          "height": 0.3166,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-065",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 65,
+      "originalQuestionNumber": 19,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "108",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4413,
+          "width": 0.8067,
+          "height": 0.1657,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-066",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 66,
+      "originalQuestionNumber": 22,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "10",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6404,
+          "width": 0.8067,
+          "height": 0.1055,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-067",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 67,
+      "originalQuestionNumber": 17,
+      "examDate": "2021-03-18",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 29,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2897,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-068",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 68,
+      "originalQuestionNumber": 19,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "106",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 29,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4078,
+          "width": 0.8067,
+          "height": 0.1477,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-069",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 69,
+      "originalQuestionNumber": 21,
+      "examDate": "2021-07-22",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "7",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 29,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.589,
+          "width": 0.8067,
+          "height": 0.1683,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-070",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 70,
+      "originalQuestionNumber": 2,
+      "examDate": "2021-09-01",
+      "session": "SEP",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 30,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.6358,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-071",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 71,
+      "originalQuestionNumber": 1,
+      "examDate": "2021-02-24",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 32,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.324,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-072",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 72,
+      "originalQuestionNumber": 8,
+      "examDate": "2021-02-24",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 33,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5029,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-073",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 73,
+      "originalQuestionNumber": 12,
+      "examDate": "2021-02-25",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 33,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.621,
+          "width": 0.8067,
+          "height": 0.1715,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-074",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 74,
+      "originalQuestionNumber": 13,
+      "examDate": "2021-02-25",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2633,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-075",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 75,
+      "originalQuestionNumber": 23,
+      "examDate": "2021-02-26",
+      "session": "FEB",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3814,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-076",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 76,
+      "originalQuestionNumber": 20,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "19",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5083,
+          "width": 0.8067,
+          "height": 0.1082,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-077",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 77,
+      "originalQuestionNumber": 2,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 35,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5424,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-078",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 78,
+      "originalQuestionNumber": 20,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "64",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 35,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6606,
+          "width": 0.8067,
+          "height": 0.171,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-079",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 79,
+      "originalQuestionNumber": 4,
+      "examDate": "2021-03-18",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 36,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2406,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-080",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 80,
+      "originalQuestionNumber": 5,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 36,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3587,
+          "width": 0.8067,
+          "height": 0.1604,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-081",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 81,
+      "originalQuestionNumber": 4,
+      "examDate": "2021-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 37,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-082",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 82,
+      "originalQuestionNumber": 12,
+      "examDate": "2021-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 38,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-083",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 83,
+      "originalQuestionNumber": 22,
+      "examDate": "2021-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "12",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 38,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.8131,
+          "width": 0.8067,
+          "height": 0.0955,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-084",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 84,
+      "originalQuestionNumber": 3,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 39,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2649,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-085",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 85,
+      "originalQuestionNumber": 6,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 39,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.383,
+          "width": 0.8067,
+          "height": 0.1034,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-086",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 86,
+      "originalQuestionNumber": 8,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 39,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5199,
+          "width": 0.8067,
+          "height": 0.2306,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-087",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 87,
+      "originalQuestionNumber": 4,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 40,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-088",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 88,
+      "originalQuestionNumber": 6,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 40,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.8131,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-089",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 89,
+      "originalQuestionNumber": 6,
+      "examDate": "2021-08-27",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 41,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.6643,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-090",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 90,
+      "originalQuestionNumber": 7,
+      "examDate": "2021-08-27",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 42,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-091",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 91,
+      "originalQuestionNumber": 6,
+      "examDate": "2021-08-31",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 43,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-092",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 92,
+      "originalQuestionNumber": 1,
+      "examDate": "2021-09-01",
+      "session": "SEP",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 43,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.8131,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-093",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 93,
+      "originalQuestionNumber": 8,
+      "examDate": "2021-02-25",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 44,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.305,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-094",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 94,
+      "originalQuestionNumber": 3,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 44,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4231,
+          "width": 0.8067,
+          "height": 0.2438,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-095",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 95,
+      "originalQuestionNumber": 17,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "80",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 44,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7004,
+          "width": 0.8067,
+          "height": 0.2169,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-096",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 96,
+      "originalQuestionNumber": 13,
+      "examDate": "2021-03-18",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 45,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2971,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-097",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 97,
+      "originalQuestionNumber": 11,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 46,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.543,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-098",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 98,
+      "originalQuestionNumber": 14,
+      "examDate": "2021-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 46,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6611,
+          "width": 0.8067,
+          "height": 0.1388,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-099",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 99,
+      "originalQuestionNumber": 11,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-100",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 100,
+      "originalQuestionNumber": 11,
+      "examDate": "2021-08-27",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 48,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.4849,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-101",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 101,
+      "originalQuestionNumber": 7,
+      "examDate": "2021-02-24",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 49,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3171,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-102",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 102,
+      "originalQuestionNumber": 1,
+      "examDate": "2021-02-25",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 49,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4353,
+          "width": 0.8067,
+          "height": 0.1572,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-103",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 103,
+      "originalQuestionNumber": 13,
+      "examDate": "2021-02-25",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 50,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3129,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-104",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 104,
+      "originalQuestionNumber": 2,
+      "examDate": "2021-02-26",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 50,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.431,
+          "width": 0.8067,
+          "height": 0.1604,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-105",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 105,
+      "originalQuestionNumber": 7,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 50,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6249,
+          "width": 0.8067,
+          "height": 0.1008,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-106",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 106,
+      "originalQuestionNumber": 11,
+      "examDate": "2021-07-22",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 51,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5762,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-107",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 107,
+      "originalQuestionNumber": 20,
+      "examDate": "2021-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "24",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 51,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6943,
+          "width": 0.8067,
+          "height": 0.1784,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-108",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 108,
+      "originalQuestionNumber": 7,
+      "examDate": "2021-08-31",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 52,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2865,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-109",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 109,
+      "originalQuestionNumber": 18,
+      "examDate": "2021-02-25",
+      "session": "FEB",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 52,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4409,
+          "width": 0.8067,
+          "height": 0.1145,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-110",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 110,
+      "originalQuestionNumber": 12,
+      "examDate": "2021-02-26",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 52,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5888,
+          "width": 0.8067,
+          "height": 0.2543,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-111",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 111,
+      "originalQuestionNumber": 6,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 53,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2438,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-112",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 112,
+      "originalQuestionNumber": 8,
+      "examDate": "2021-03-18",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 53,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3619,
+          "width": 0.8067,
+          "height": 0.4976,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-113",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 113,
+      "originalQuestionNumber": 8,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 54,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2696,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-114",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 114,
+      "originalQuestionNumber": 4,
+      "examDate": "2021-08-27",
+      "session": "AUG",
+      "type": "multiple",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 54,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3878,
+          "width": 0.8067,
+          "height": 0.1583,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Multiple-correct answer from source key (B, D). Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-115",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 115,
+      "originalQuestionNumber": 10,
+      "examDate": "2021-08-27",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 55,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-116",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 116,
+      "originalQuestionNumber": 13,
+      "examDate": "2021-02-24",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 56,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.6364,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-117",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 117,
+      "originalQuestionNumber": 17,
+      "examDate": "2021-02-26",
+      "session": "FEB",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 56,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7545,
+          "width": 0.8067,
+          "height": 0.0971,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-118",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 118,
+      "originalQuestionNumber": 14,
+      "examDate": "2021-03-18",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 57,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1879,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-119",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 119,
+      "originalQuestionNumber": 11,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 57,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.306,
+          "width": 0.8067,
+          "height": 0.3372,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-120",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 120,
+      "originalQuestionNumber": 6,
+      "examDate": "2021-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 57,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6766,
+          "width": 0.8067,
+          "height": 0.1725,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-121",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 121,
+      "originalQuestionNumber": 8,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 58,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1187,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-122",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 122,
+      "originalQuestionNumber": 21,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 58,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2369,
+          "width": 0.8067,
+          "height": 0.3694,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-123",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 123,
+      "originalQuestionNumber": 4,
+      "examDate": "2021-09-01",
+      "session": "SEP",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 58,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6397,
+          "width": 0.8067,
+          "height": 0.2818,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-124",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 124,
+      "originalQuestionNumber": 4,
+      "examDate": "2021-02-26",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 59,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.2111,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-125",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 125,
+      "originalQuestionNumber": 5,
+      "examDate": "2021-02-26",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 59,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3619,
+          "width": 0.8067,
+          "height": 0.2696,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-126",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 126,
+      "originalQuestionNumber": 7,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 59,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.665,
+          "width": 0.8067,
+          "height": 0.1604,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-127",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 127,
+      "originalQuestionNumber": 9,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 60,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.4944,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-128",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 128,
+      "originalQuestionNumber": 20,
+      "examDate": "2021-03-18",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 60,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6126,
+          "width": 0.8067,
+          "height": 0.1594,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-129",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 129,
+      "originalQuestionNumber": 6,
+      "examDate": "2021-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 61,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3119,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-130",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 130,
+      "originalQuestionNumber": 4,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 61,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.43,
+          "width": 0.8067,
+          "height": 0.2543,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-131",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 131,
+      "originalQuestionNumber": 6,
+      "examDate": "2021-08-27",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 61,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7178,
+          "width": 0.8067,
+          "height": 0.1736,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-132",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 132,
+      "originalQuestionNumber": 16,
+      "examDate": "2021-08-31",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "5",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 62,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2776,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-133",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 133,
+      "originalQuestionNumber": 10,
+      "examDate": "2021-09-01",
+      "session": "SEP",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 62,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3957,
+          "width": 0.8067,
+          "height": 0.4907,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-134",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 134,
+      "originalQuestionNumber": 5,
+      "examDate": "2021-02-24",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 63,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1741,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-135",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 135,
+      "originalQuestionNumber": 11,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 63,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2923,
+          "width": 0.8067,
+          "height": 0.1361,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-136",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 136,
+      "originalQuestionNumber": 12,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 64,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-137",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 137,
+      "originalQuestionNumber": 9,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 65,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1414,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-138",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 138,
+      "originalQuestionNumber": 9,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 65,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2595,
+          "width": 0.8067,
+          "height": 0.1414,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-139",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 139,
+      "originalQuestionNumber": 22,
+      "examDate": "2021-07-22",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 65,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4344,
+          "width": 0.8067,
+          "height": 0.1219,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-140",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 140,
+      "originalQuestionNumber": 3,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 65,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5898,
+          "width": 0.8067,
+          "height": 0.2564,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-141",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 141,
+      "originalQuestionNumber": 10,
+      "examDate": "2021-08-27",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 66,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1187,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-142",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Purification and Characterisation",
+      "topic": "Organic Chemistry",
+      "questionNumber": 142,
+      "originalQuestionNumber": 15,
+      "examDate": "2021-02-25",
+      "session": "FEB",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 66,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2731,
+          "width": 0.8067,
+          "height": 0.4839,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-143",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Purification and Characterisation",
+      "topic": "Organic Chemistry",
+      "questionNumber": 143,
+      "originalQuestionNumber": 7,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 67,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2802,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-144",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Purification and Characterisation",
+      "topic": "Organic Chemistry",
+      "questionNumber": 144,
+      "originalQuestionNumber": 18,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "5",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 67,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3983,
+          "width": 0.8067,
+          "height": 0.353,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-145",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Purification and Characterisation",
+      "topic": "Organic Chemistry",
+      "questionNumber": 145,
+      "originalQuestionNumber": 21,
+      "examDate": "2021-08-31",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "7",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 68,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3314,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-146",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 146,
+      "originalQuestionNumber": 6,
+      "examDate": "2021-02-24",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 70,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.2216,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-147",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 147,
+      "originalQuestionNumber": 10,
+      "examDate": "2021-02-24",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 70,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3724,
+          "width": 0.8067,
+          "height": 0.1018,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-148",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 148,
+      "originalQuestionNumber": 4,
+      "examDate": "2021-02-26",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 70,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5077,
+          "width": 0.8067,
+          "height": 0.419,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-149",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 149,
+      "originalQuestionNumber": 1,
+      "examDate": "2021-07-22",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 71,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1414,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-150",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 150,
+      "originalQuestionNumber": 3,
+      "examDate": "2021-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 71,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2595,
+          "width": 0.8067,
+          "height": 0.2063,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-151",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 151,
+      "originalQuestionNumber": 1,
+      "examDate": "2021-02-26",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 71,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5356,
+          "width": 0.8067,
+          "height": 0.306,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-152",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 152,
+      "originalQuestionNumber": 2,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 72,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-153",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 153,
+      "originalQuestionNumber": 4,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 73,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2438,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-154",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 154,
+      "originalQuestionNumber": 11,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 73,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3619,
+          "width": 0.8067,
+          "height": 0.3467,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-155",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 155,
+      "originalQuestionNumber": 7,
+      "examDate": "2021-03-18",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 73,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7421,
+          "width": 0.8067,
+          "height": 0.1018,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-156",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 156,
+      "originalQuestionNumber": 1,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 74,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1008,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-157",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 157,
+      "originalQuestionNumber": 9,
+      "examDate": "2021-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 74,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2189,
+          "width": 0.8067,
+          "height": 0.1013,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-158",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 158,
+      "originalQuestionNumber": 5,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 74,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3537,
+          "width": 0.8067,
+          "height": 0.1113,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-159",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 159,
+      "originalQuestionNumber": 21,
+      "examDate": "2021-08-27",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 74,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4985,
+          "width": 0.8067,
+          "height": 0.3651,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-160",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 160,
+      "originalQuestionNumber": 21,
+      "examDate": "2021-09-01",
+      "session": "SEP",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "173",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 75,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1514,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-161",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "s Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 161,
+      "originalQuestionNumber": 2,
+      "examDate": "2021-02-24",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 75,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3058,
+          "width": 0.8067,
+          "height": 0.1377,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-162",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "s Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 162,
+      "originalQuestionNumber": 8,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 75,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.477,
+          "width": 0.8067,
+          "height": 0.2696,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-163",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "s Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 163,
+      "originalQuestionNumber": 8,
+      "examDate": "2021-03-18",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 76,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2591,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-164",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "s Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 164,
+      "originalQuestionNumber": 17,
+      "examDate": "2021-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 76,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3772,
+          "width": 0.8067,
+          "height": 0.1446,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-165",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "s Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 165,
+      "originalQuestionNumber": 12,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 77,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3989,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-166",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 166,
+      "originalQuestionNumber": 4,
+      "examDate": "2021-02-25",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 77,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5533,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-167",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 167,
+      "originalQuestionNumber": 6,
+      "examDate": "2021-02-26",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 78,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2865,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-168",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 168,
+      "originalQuestionNumber": 12,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 78,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4047,
+          "width": 0.8067,
+          "height": 0.2359,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-169",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 169,
+      "originalQuestionNumber": 3,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 79,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3963,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-170",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 170,
+      "originalQuestionNumber": 16,
+      "examDate": "2021-03-18",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 79,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5144,
+          "width": 0.8067,
+          "height": 0.1113,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-171",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 171,
+      "originalQuestionNumber": 8,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 79,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6592,
+          "width": 0.8067,
+          "height": 0.2306,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-172",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 172,
+      "originalQuestionNumber": 14,
+      "examDate": "2021-07-22",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 80,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1546,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-173",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 173,
+      "originalQuestionNumber": 7,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 80,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2727,
+          "width": 0.8067,
+          "height": 0.2258,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-174",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 174,
+      "originalQuestionNumber": 9,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 81,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.419,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-175",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 175,
+      "originalQuestionNumber": 16,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 81,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5371,
+          "width": 0.8067,
+          "height": 0.1208,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-176",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 176,
+      "originalQuestionNumber": 7,
+      "examDate": "2021-02-26",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 82,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2216,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-177",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 177,
+      "originalQuestionNumber": 12,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 83,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-178",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 178,
+      "originalQuestionNumber": 2,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 84,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.6358,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-179",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 179,
+      "originalQuestionNumber": 18,
+      "examDate": "2021-03-17",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "49",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 84,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.754,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-180",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 180,
+      "originalQuestionNumber": 7,
+      "examDate": "2021-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 85,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1171,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-181",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 181,
+      "originalQuestionNumber": 17,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "7",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 85,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2353,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-182",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 182,
+      "originalQuestionNumber": 4,
+      "examDate": "2021-08-27",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 85,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3621,
+          "width": 0.8067,
+          "height": 0.4965,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-183",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 183,
+      "originalQuestionNumber": 13,
+      "examDate": "2021-09-01",
+      "session": "SEP",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 86,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1177,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-184",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 184,
+      "originalQuestionNumber": 5,
+      "examDate": "2021-02-25",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 86,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.272,
+          "width": 0.8067,
+          "height": 0.2665,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-185",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 185,
+      "originalQuestionNumber": 9,
+      "examDate": "2021-02-25",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 86,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.572,
+          "width": 0.8067,
+          "height": 0.2586,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-186",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 186,
+      "originalQuestionNumber": 15,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 87,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1018,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-187",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 187,
+      "originalQuestionNumber": 21,
+      "examDate": "2021-03-18",
+      "session": "MAR",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 87,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.22,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-188",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 188,
+      "originalQuestionNumber": 15,
+      "examDate": "2021-07-20",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 87,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3463,
+          "width": 0.8067,
+          "height": 0.1472,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-189",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 189,
+      "originalQuestionNumber": 17,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 87,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.527,
+          "width": 0.8067,
+          "height": 0.1113,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-190",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 190,
+      "originalQuestionNumber": 7,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 87,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6718,
+          "width": 0.8067,
+          "height": 0.1715,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-191",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 191,
+      "originalQuestionNumber": 18,
+      "examDate": "2021-08-26",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "5",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 88,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1514,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-192",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 192,
+      "originalQuestionNumber": 17,
+      "examDate": "2021-08-27",
+      "session": "AUG",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 88,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2696,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-193",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 193,
+      "originalQuestionNumber": 8,
+      "examDate": "2021-08-31",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 88,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.397,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-194",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 194,
+      "originalQuestionNumber": 9,
+      "examDate": "2021-08-31",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 88,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5233,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-195",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 195,
+      "originalQuestionNumber": 5,
+      "examDate": "2021-09-01",
+      "session": "SEP",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 89,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.4907,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-196",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "General Principles and Processes of Isolation of Metals",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 196,
+      "originalQuestionNumber": 7,
+      "examDate": "2021-02-24",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 89,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6451,
+          "width": 0.8067,
+          "height": 0.2696,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-197",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Practical Chemistry and Salt Analysis",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 197,
+      "originalQuestionNumber": 9,
+      "examDate": "2021-02-26",
+      "session": "FEB",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 90,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.1173,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-198",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Practical Chemistry and Salt Analysis",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 198,
+      "originalQuestionNumber": 1,
+      "examDate": "2021-03-16",
+      "session": "MAR",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 91,
+        "cropBox": {
+          "x": 0.1125,
+          "y": 0.0847,
+          "width": 0.7751,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-199",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Practical Chemistry and Salt Analysis",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 199,
+      "originalQuestionNumber": 15,
+      "examDate": "2021-07-27",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1575",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 91,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.8131,
+          "width": 0.8067,
+          "height": 0.1135,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2021-CHEM-200",
+      "year": 2021,
+      "subject": "Chemistry",
+      "chapter": "Practical Chemistry and Salt Analysis",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 200,
+      "originalQuestionNumber": 11,
+      "examDate": "2021-08-31",
+      "session": "AUG",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/JEE_Main_Chemistry_Top_200_2021_compressed_43d2cff6.pdf",
+        "sourcePage": 92,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    }
+  ]
+}

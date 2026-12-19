@@ -1,0 +1,6 @@
+{
+  "name": "JEE PYQ LAB",
+  "description": "Mobile-first JEE Main Chemistry and Mathematics PYQ practice bank, custom test builder, CBT exam engine, bookmarking, and performance analysis platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,6315 @@
+{
+  "document": {
+    "title": "Top 200 Chemistry Questions of JEE Main 2022",
+    "subject": "Chemistry",
+    "year": 2022,
+    "totalQuestions": 200,
+    "totalPages": 94,
+    "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+    "sessions": [
+      "JUL",
+      "JUN"
+    ],
+    "examDates": [
+      "2022-06-24",
+      "2022-06-25",
+      "2022-06-26",
+      "2022-06-27",
+      "2022-06-28",
+      "2022-06-29",
+      "2022-06-30",
+      "2022-07-25",
+      "2022-07-26",
+      "2022-07-27",
+      "2022-07-28",
+      "2022-07-29",
+      "2022-07-30"
+    ],
+    "sections": {
+      "Physical Chemistry": 70,
+      "Organic Chemistry": 75,
+      "Inorganic Chemistry": 55
+    },
+    "answerKeyPage": 93,
+    "answerKeyPages": [
+      93,
+      94
+    ],
+    "cropCoordinateSystem": "normalized_top_left",
+    "extractionNotes": "All 200 questions extracted in original PDF order across Physical (70), Organic (75), and Inorganic (55) Chemistry. Exact normalized top-left cropBox coordinates extracted directly from PDF image transforms (200/200 verified, zero overlaps). Text transcription is omitted; questions render crisply via PDF.js crop panels."
+  },
+  "chapters": [
+    {
+      "index": 1,
+      "name": "Some Basic Concepts and Stoichiometry",
+      "section": "Physical Chemistry",
+      "questionCount": 8,
+      "startPage": 7,
+      "questionRange": [
+        1,
+        8
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Atomic Structure",
+      "section": "Physical Chemistry",
+      "questionCount": 10,
+      "startPage": 8,
+      "questionRange": [
+        9,
+        18
+      ]
+    },
+    {
+      "index": 3,
+      "name": "States of Matter",
+      "section": "Physical Chemistry",
+      "questionCount": 2,
+      "startPage": 11,
+      "questionRange": [
+        19,
+        20
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Thermodynamics",
+      "section": "Physical Chemistry",
+      "questionCount": 10,
+      "startPage": 12,
+      "questionRange": [
+        21,
+        30
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Equilibrium",
+      "section": "Physical Chemistry",
+      "questionCount": 10,
+      "startPage": 15,
+      "questionRange": [
+        31,
+        40
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Redox Reactions",
+      "section": "Physical Chemistry",
+      "questionCount": 7,
+      "startPage": 18,
+      "questionRange": [
+        41,
+        47
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Solutions",
+      "section": "Physical Chemistry",
+      "questionCount": 10,
+      "startPage": 20,
+      "questionRange": [
+        48,
+        57
+      ]
+    },
+    {
+      "index": 8,
+      "name": "Electrochemistry",
+      "section": "Physical Chemistry",
+      "questionCount": 7,
+      "startPage": 22,
+      "questionRange": [
+        58,
+        64
+      ]
+    },
+    {
+      "index": 9,
+      "name": "Chemical Kinetics",
+      "section": "Physical Chemistry",
+      "questionCount": 6,
+      "startPage": 24,
+      "questionRange": [
+        65,
+        70
+      ]
+    },
+    {
+      "index": 10,
+      "name": "General Organic Chemistry",
+      "section": "Organic Chemistry",
+      "questionCount": 16,
+      "startPage": 28,
+      "questionRange": [
+        71,
+        86
+      ]
+    },
+    {
+      "index": 11,
+      "name": "Hydrocarbons",
+      "section": "Organic Chemistry",
+      "questionCount": 12,
+      "startPage": 36,
+      "questionRange": [
+        87,
+        98
+      ]
+    },
+    {
+      "index": 12,
+      "name": "Haloalkanes and Haloarenes",
+      "section": "Organic Chemistry",
+      "questionCount": 8,
+      "startPage": 44,
+      "questionRange": [
+        99,
+        106
+      ]
+    },
+    {
+      "index": 13,
+      "name": "Alcohols, Phenols and Ethers",
+      "section": "Organic Chemistry",
+      "questionCount": 7,
+      "startPage": 49,
+      "questionRange": [
+        107,
+        113
+      ]
+    },
+    {
+      "index": 14,
+      "name": "Aldehydes, Ketones and Carboxylic Acids",
+      "section": "Organic Chemistry",
+      "questionCount": 12,
+      "startPage": 54,
+      "questionRange": [
+        114,
+        125
+      ]
+    },
+    {
+      "index": 15,
+      "name": "Amines",
+      "section": "Organic Chemistry",
+      "questionCount": 8,
+      "startPage": 63,
+      "questionRange": [
+        126,
+        133
+      ]
+    },
+    {
+      "index": 16,
+      "name": "Biomolecules and Polymers",
+      "section": "Organic Chemistry",
+      "questionCount": 12,
+      "startPage": 68,
+      "questionRange": [
+        134,
+        145
+      ]
+    },
+    {
+      "index": 17,
+      "name": "Classification and Periodicity",
+      "section": "Inorganic Chemistry",
+      "questionCount": 6,
+      "startPage": 74,
+      "questionRange": [
+        146,
+        151
+      ]
+    },
+    {
+      "index": 18,
+      "name": "Chemical Bonding",
+      "section": "Inorganic Chemistry",
+      "questionCount": 12,
+      "startPage": 75,
+      "questionRange": [
+        152,
+        163
+      ]
+    },
+    {
+      "index": 19,
+      "name": "s Block Elements",
+      "section": "Inorganic Chemistry",
+      "questionCount": 4,
+      "startPage": 78,
+      "questionRange": [
+        164,
+        167
+      ]
+    },
+    {
+      "index": 20,
+      "name": "p Block Elements",
+      "section": "Inorganic Chemistry",
+      "questionCount": 12,
+      "startPage": 80,
+      "questionRange": [
+        168,
+        179
+      ]
+    },
+    {
+      "index": 21,
+      "name": "d and f Block Elements",
+      "section": "Inorganic Chemistry",
+      "questionCount": 8,
+      "startPage": 84,
+      "questionRange": [
+        180,
+        187
+      ]
+    },
+    {
+      "index": 22,
+      "name": "Coordination Compounds",
+      "section": "Inorganic Chemistry",
+      "questionCount": 8,
+      "startPage": 86,
+      "questionRange": [
+        188,
+        195
+      ]
+    },
+    {
+      "index": 23,
+      "name": "General Principles and Processes of Isolation of Metals",
+      "section": "Inorganic Chemistry",
+      "questionCount": 2,
+      "startPage": 88,
+      "questionRange": [
+        196,
+        197
+      ]
+    },
+    {
+      "index": 24,
+      "name": "Practical Chemistry and Salt Analysis",
+      "section": "Inorganic Chemistry",
+      "questionCount": 3,
+      "startPage": 89,
+      "questionRange": [
+        198,
+        200
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "2022-CHEM-001",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 1,
+      "originalQuestionNumber": 1,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 7,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.1414,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-002",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 2,
+      "originalQuestionNumber": 16,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "143",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 7,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2922,
+          "width": 0.8067,
+          "height": 0.1161,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-003",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 3,
+      "originalQuestionNumber": 14,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 7,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4418,
+          "width": 0.8067,
+          "height": 0.2491,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-004",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 4,
+      "originalQuestionNumber": 18,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 7,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7243,
+          "width": 0.8067,
+          "height": 0.1293,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-005",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 5,
+      "originalQuestionNumber": 1,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1446,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-006",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 6,
+      "originalQuestionNumber": 1,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2627,
+          "width": 0.8067,
+          "height": 0.1398,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-007",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 7,
+      "originalQuestionNumber": 5,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.436,
+          "width": 0.8067,
+          "height": 0.2807,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-008",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts and Stoichiometry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 8,
+      "originalQuestionNumber": 2,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 8,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7502,
+          "width": 0.8067,
+          "height": 0.1398,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-009",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 9,
+      "originalQuestionNumber": 7,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1441,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-010",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 10,
+      "originalQuestionNumber": 16,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2622,
+          "width": 0.8067,
+          "height": 0.1193,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-011",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 11,
+      "originalQuestionNumber": 20,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4149,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-012",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 12,
+      "originalQuestionNumber": 4,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 9,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5423,
+          "width": 0.8067,
+          "height": 0.2232,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-013",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 13,
+      "originalQuestionNumber": 2,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2068,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-014",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 14,
+      "originalQuestionNumber": 13,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.325,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-015",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 15,
+      "originalQuestionNumber": 1,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4518,
+          "width": 0.8067,
+          "height": 0.2047,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-016",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 16,
+      "originalQuestionNumber": 3,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 10,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.69,
+          "width": 0.8067,
+          "height": 0.2348,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-017",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 17,
+      "originalQuestionNumber": 1,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 11,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.219,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-018",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "topic": "Physical Chemistry",
+      "questionNumber": 18,
+      "originalQuestionNumber": 1,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 11,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3371,
+          "width": 0.8067,
+          "height": 0.0987,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-019",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "States of Matter",
+      "topic": "Physical Chemistry",
+      "questionNumber": 19,
+      "originalQuestionNumber": 17,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1718",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.4353,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-020",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "States of Matter",
+      "topic": "Physical Chemistry",
+      "questionNumber": 20,
+      "originalQuestionNumber": 17,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "5",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5535,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-021",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 21,
+      "originalQuestionNumber": 12,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "727",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 12,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7165,
+          "width": 0.8067,
+          "height": 0.1472,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-022",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 22,
+      "originalQuestionNumber": 18,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "38",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1383,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-023",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 23,
+      "originalQuestionNumber": 17,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "0",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2564,
+          "width": 0.8067,
+          "height": 0.1578,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-024",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 24,
+      "originalQuestionNumber": 4,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4476,
+          "width": 0.8067,
+          "height": 0.2195,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-025",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 25,
+      "originalQuestionNumber": 16,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 13,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7006,
+          "width": 0.8067,
+          "height": 0.153,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-026",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 26,
+      "originalQuestionNumber": 18,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "200",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1129,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-027",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 27,
+      "originalQuestionNumber": 5,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.231,
+          "width": 0.8067,
+          "height": 0.1741,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-028",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 28,
+      "originalQuestionNumber": 2,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4386,
+          "width": 0.8067,
+          "height": 0.2681,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-029",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 29,
+      "originalQuestionNumber": 3,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 14,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7402,
+          "width": 0.8067,
+          "height": 0.1567,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-030",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 30,
+      "originalQuestionNumber": 3,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "multiple",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": [
+        "B",
+        "D"
+      ],
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2253,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Official source key prints multiple-correct answer (B, D). Verify against source PDF p.15. Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-031",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 31,
+      "originalQuestionNumber": 12,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3797,
+          "width": 0.8067,
+          "height": 0.1272,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-032",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 32,
+      "originalQuestionNumber": 16,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1107",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 15,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5403,
+          "width": 0.8067,
+          "height": 0.172,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-033",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 33,
+      "originalQuestionNumber": 14,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "476",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2074,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-034",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 34,
+      "originalQuestionNumber": 4,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3255,
+          "width": 0.8067,
+          "height": 0.19,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-035",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 35,
+      "originalQuestionNumber": 3,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5489,
+          "width": 0.8067,
+          "height": 0.1425,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-036",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 36,
+      "originalQuestionNumber": 3,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 16,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7249,
+          "width": 0.8067,
+          "height": 0.1525,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-037",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 37,
+      "originalQuestionNumber": 3,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1762,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-038",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 38,
+      "originalQuestionNumber": 3,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 17,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2944,
+          "width": 0.8067,
+          "height": 0.5319,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-039",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 39,
+      "originalQuestionNumber": 14,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2316,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-040",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "topic": "Physical Chemistry",
+      "questionNumber": 40,
+      "originalQuestionNumber": 17,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3498,
+          "width": 0.8067,
+          "height": 0.1335,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-041",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 41,
+      "originalQuestionNumber": 5,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.553,
+          "width": 0.8067,
+          "height": 0.1995,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-042",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 42,
+      "originalQuestionNumber": 16,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "0",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 18,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7859,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-043",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 43,
+      "originalQuestionNumber": 5,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 19,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.0987,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-044",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 44,
+      "originalQuestionNumber": 7,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 19,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2168,
+          "width": 0.8067,
+          "height": 0.4702,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-045",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 45,
+      "originalQuestionNumber": 20,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 19,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7204,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-046",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 46,
+      "originalQuestionNumber": 7,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1145,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-047",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Redox Reactions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 47,
+      "originalQuestionNumber": 14,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2326,
+          "width": 0.8067,
+          "height": 0.0987,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-048",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 48,
+      "originalQuestionNumber": 3,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.401,
+          "width": 0.8067,
+          "height": 0.1208,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-049",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 49,
+      "originalQuestionNumber": 15,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "200",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 20,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5553,
+          "width": 0.8067,
+          "height": 0.1135,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-050",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 50,
+      "originalQuestionNumber": 1,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2696,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-051",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 51,
+      "originalQuestionNumber": 13,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "125",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3878,
+          "width": 0.8067,
+          "height": 0.1177,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-052",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 52,
+      "originalQuestionNumber": 14,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "29",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5389,
+          "width": 0.8067,
+          "height": 0.152,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-053",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 53,
+      "originalQuestionNumber": 2,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 21,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7243,
+          "width": 0.8067,
+          "height": 0.1145,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-054",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 54,
+      "originalQuestionNumber": 3,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1145,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-055",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 55,
+      "originalQuestionNumber": 22,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2326,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-056",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 56,
+      "originalQuestionNumber": 13,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.36,
+          "width": 0.8067,
+          "height": 0.2253,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-057",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "topic": "Physical Chemistry",
+      "questionNumber": 57,
+      "originalQuestionNumber": 19,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 22,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6188,
+          "width": 0.8067,
+          "height": 0.1177,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-058",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 58,
+      "originalQuestionNumber": 7,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2417,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-059",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 59,
+      "originalQuestionNumber": 5,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3598,
+          "width": 0.8067,
+          "height": 0.1546,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-060",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 60,
+      "originalQuestionNumber": 19,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5479,
+          "width": 0.8067,
+          "height": 0.0992,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-061",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 61,
+      "originalQuestionNumber": 13,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "127",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 23,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6805,
+          "width": 0.8067,
+          "height": 0.1171,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-062",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 62,
+      "originalQuestionNumber": 17,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "7",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1831,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-063",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 63,
+      "originalQuestionNumber": 4,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3012,
+          "width": 0.8067,
+          "height": 0.191,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-064",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Physical Chemistry",
+      "questionNumber": 64,
+      "originalQuestionNumber": 4,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 24,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5257,
+          "width": 0.8067,
+          "height": 0.2406,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-065",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 65,
+      "originalQuestionNumber": 21,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2037,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-066",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 66,
+      "originalQuestionNumber": 22,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3218,
+          "width": 0.8067,
+          "height": 0.1061,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-067",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 67,
+      "originalQuestionNumber": 21,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "59",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4613,
+          "width": 0.8067,
+          "height": 0.1177,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-068",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 68,
+      "originalQuestionNumber": 18,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "165",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 25,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6125,
+          "width": 0.8067,
+          "height": 0.124,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-069",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 69,
+      "originalQuestionNumber": 6,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.324,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-070",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "topic": "Physical Chemistry",
+      "questionNumber": 70,
+      "originalQuestionNumber": 20,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 26,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4421,
+          "width": 0.8067,
+          "height": 0.1509,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-071",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 71,
+      "originalQuestionNumber": 9,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.1984,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-072",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 72,
+      "originalQuestionNumber": 20,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3492,
+          "width": 0.8067,
+          "height": 0.2549,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-073",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 73,
+      "originalQuestionNumber": 21,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 28,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6375,
+          "width": 0.8067,
+          "height": 0.1235,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-074",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 74,
+      "originalQuestionNumber": 8,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 29,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-075",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 75,
+      "originalQuestionNumber": 3,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 29,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.8131,
+          "width": 0.8067,
+          "height": 0.1066,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-076",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 76,
+      "originalQuestionNumber": 7,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 30,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-077",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 77,
+      "originalQuestionNumber": 19,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "46",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 31,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2702,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-078",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 78,
+      "originalQuestionNumber": 17,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "64",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 31,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3883,
+          "width": 0.8067,
+          "height": 0.0955,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-079",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 79,
+      "originalQuestionNumber": 6,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 32,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-080",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 80,
+      "originalQuestionNumber": 11,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 33,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3657,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-081",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 81,
+      "originalQuestionNumber": 20,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 33,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4838,
+          "width": 0.8067,
+          "height": 0.3013,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-082",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 82,
+      "originalQuestionNumber": 6,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2042,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-083",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 83,
+      "originalQuestionNumber": 2,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 34,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3223,
+          "width": 0.8067,
+          "height": 0.2353,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-084",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 84,
+      "originalQuestionNumber": 9,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 35,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-085",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 85,
+      "originalQuestionNumber": 10,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 36,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5762,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-086",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "questionNumber": 86,
+      "originalQuestionNumber": 18,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "54",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 36,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6943,
+          "width": 0.8067,
+          "height": 0.1161,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-087",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 87,
+      "originalQuestionNumber": 7,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 37,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-088",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 88,
+      "originalQuestionNumber": 10,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 38,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3467,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-089",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 89,
+      "originalQuestionNumber": 11,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 38,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4648,
+          "width": 0.8067,
+          "height": 0.2359,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-090",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 90,
+      "originalQuestionNumber": 13,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 39,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5361,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-091",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 91,
+      "originalQuestionNumber": 23,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1143",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 39,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6542,
+          "width": 0.8067,
+          "height": 0.0997,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-092",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 92,
+      "originalQuestionNumber": 9,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 40,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-093",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 93,
+      "originalQuestionNumber": 19,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "7",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 40,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.8131,
+          "width": 0.8067,
+          "height": 0.1145,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-094",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 94,
+      "originalQuestionNumber": 20,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 41,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1873,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-095",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 95,
+      "originalQuestionNumber": 24,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 41,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3054,
+          "width": 0.8067,
+          "height": 0.0997,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-096",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 96,
+      "originalQuestionNumber": 8,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 42,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-097",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 97,
+      "originalQuestionNumber": 12,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 43,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2343,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-098",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "topic": "Organic Chemistry",
+      "questionNumber": 98,
+      "originalQuestionNumber": 7,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 44,
+        "cropBox": {
+          "x": 0.2448,
+          "y": 0.0847,
+          "width": 0.5103,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-099",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 99,
+      "originalQuestionNumber": 10,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 45,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5208,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-100",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 100,
+      "originalQuestionNumber": 10,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 46,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-101",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 101,
+      "originalQuestionNumber": 4,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2353,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-102",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 102,
+      "originalQuestionNumber": 19,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3535,
+          "width": 0.8067,
+          "height": 0.0971,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-103",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 103,
+      "originalQuestionNumber": 16,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "24",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.484,
+          "width": 0.8067,
+          "height": 0.1129,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-104",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 104,
+      "originalQuestionNumber": 18,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "12",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 47,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6304,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-105",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 105,
+      "originalQuestionNumber": 9,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 48,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-106",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "topic": "Organic Chemistry",
+      "questionNumber": 106,
+      "originalQuestionNumber": 8,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 49,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-107",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 107,
+      "originalQuestionNumber": 10,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 50,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.22,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-108",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 108,
+      "originalQuestionNumber": 21,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 50,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3382,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-109",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 109,
+      "originalQuestionNumber": 14,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 50,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.465,
+          "width": 0.8067,
+          "height": 0.1018,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-110",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 110,
+      "originalQuestionNumber": 12,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 51,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.353,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-111",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 111,
+      "originalQuestionNumber": 11,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 52,
+        "cropBox": {
+          "x": 0.1008,
+          "y": 0.0847,
+          "width": 0.7983,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-112",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 112,
+      "originalQuestionNumber": 10,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 53,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-113",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 113,
+      "originalQuestionNumber": 14,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 54,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1346,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-114",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 114,
+      "originalQuestionNumber": 8,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 55,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-115",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 115,
+      "originalQuestionNumber": 16,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "154",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 56,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3119,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-116",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 116,
+      "originalQuestionNumber": 9,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 56,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.43,
+          "width": 0.8067,
+          "height": 0.2517,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-117",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 117,
+      "originalQuestionNumber": 9,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 57,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-118",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 118,
+      "originalQuestionNumber": 16,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 58,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.143,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-119",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 119,
+      "originalQuestionNumber": 7,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 59,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-120",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 120,
+      "originalQuestionNumber": 10,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 60,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5857,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-121",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 121,
+      "originalQuestionNumber": 11,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 61,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-122",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 122,
+      "originalQuestionNumber": 22,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 61,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.8131,
+          "width": 0.8067,
+          "height": 0.1177,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-123",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 123,
+      "originalQuestionNumber": 11,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 62,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1963,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-124",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 124,
+      "originalQuestionNumber": 11,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 63,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-125",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "topic": "Organic Chemistry",
+      "questionNumber": 125,
+      "originalQuestionNumber": 23,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "9",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 63,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.8131,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-126",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 126,
+      "originalQuestionNumber": 13,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 64,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0912,
+          "width": 0.8067,
+          "height": 0.1683,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-127",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 127,
+      "originalQuestionNumber": 10,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 65,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-128",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 128,
+      "originalQuestionNumber": 11,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 66,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2981,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-129",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 129,
+      "originalQuestionNumber": 11,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 66,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4163,
+          "width": 0.8067,
+          "height": 0.0987,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-130",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 130,
+      "originalQuestionNumber": 15,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 66,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5484,
+          "width": 0.8067,
+          "height": 0.2675,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-131",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 131,
+      "originalQuestionNumber": 10,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 67,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.219,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-132",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 132,
+      "originalQuestionNumber": 7,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 67,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3371,
+          "width": 0.8067,
+          "height": 0.4601,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-133",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "topic": "Organic Chemistry",
+      "questionNumber": 133,
+      "originalQuestionNumber": 21,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "40",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 68,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1937,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-134",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 134,
+      "originalQuestionNumber": 14,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "54",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 68,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.348,
+          "width": 0.8067,
+          "height": 0.1013,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-135",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 135,
+      "originalQuestionNumber": 2,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 68,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4828,
+          "width": 0.8067,
+          "height": 0.2491,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-136",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 136,
+      "originalQuestionNumber": 20,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "9",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 68,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7653,
+          "width": 0.8067,
+          "height": 0.0997,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-137",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 137,
+      "originalQuestionNumber": 10,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 69,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5873,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-138",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 138,
+      "originalQuestionNumber": 13,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 70,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.3604,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-139",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 139,
+      "originalQuestionNumber": 12,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 70,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4785,
+          "width": 0.8067,
+          "height": 0.1018,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-140",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 140,
+      "originalQuestionNumber": 14,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "330",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 70,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6138,
+          "width": 0.8067,
+          "height": 0.258,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-141",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 141,
+      "originalQuestionNumber": 16,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 71,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.0955,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-142",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 142,
+      "originalQuestionNumber": 10,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 71,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2136,
+          "width": 0.8067,
+          "height": 0.2026,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-143",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 143,
+      "originalQuestionNumber": 10,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 71,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4497,
+          "width": 0.8067,
+          "height": 0.0987,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-144",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 144,
+      "originalQuestionNumber": 13,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 71,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5819,
+          "width": 0.8067,
+          "height": 0.219,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-145",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Biomolecules and Polymers",
+      "topic": "Organic Chemistry",
+      "questionNumber": 145,
+      "originalQuestionNumber": 13,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 72,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2348,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-146",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 146,
+      "originalQuestionNumber": 5,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 74,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.1173,
+          "width": 0.8067,
+          "height": 0.2818,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-147",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 147,
+      "originalQuestionNumber": 3,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 74,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4326,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-148",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 148,
+      "originalQuestionNumber": 1,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 74,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.56,
+          "width": 0.8067,
+          "height": 0.1008,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-149",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 149,
+      "originalQuestionNumber": 5,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 74,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6942,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-150",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 150,
+      "originalQuestionNumber": 3,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 75,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2032,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-151",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Classification and Periodicity",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 151,
+      "originalQuestionNumber": 4,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 75,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3213,
+          "width": 0.8067,
+          "height": 0.201,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-152",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 152,
+      "originalQuestionNumber": 1,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 75,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.592,
+          "width": 0.8067,
+          "height": 0.2522,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-153",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 153,
+      "originalQuestionNumber": 3,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 76,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1446,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-154",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 154,
+      "originalQuestionNumber": 4,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 76,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.2627,
+          "width": 0.8067,
+          "height": 0.2501,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-155",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 155,
+      "originalQuestionNumber": 2,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 76,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5463,
+          "width": 0.8067,
+          "height": 0.1805,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-156",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 156,
+      "originalQuestionNumber": 16,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 76,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7602,
+          "width": 0.8067,
+          "height": 0.0997,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-157",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 157,
+      "originalQuestionNumber": 12,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 77,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.1018,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-158",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 158,
+      "originalQuestionNumber": 1,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 77,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.22,
+          "width": 0.8067,
+          "height": 0.2876,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-159",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 159,
+      "originalQuestionNumber": 2,
+      "examDate": "2022-07-26",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 77,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.541,
+          "width": 0.8067,
+          "height": 0.1847,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-160",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 160,
+      "originalQuestionNumber": 5,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 78,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2348,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-161",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 161,
+      "originalQuestionNumber": 15,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 78,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3529,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-162",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 162,
+      "originalQuestionNumber": 5,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 78,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4803,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-163",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 163,
+      "originalQuestionNumber": 21,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 78,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6077,
+          "width": 0.8067,
+          "height": 0.1177,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-164",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "s Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 164,
+      "originalQuestionNumber": 13,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "98",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 78,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7951,
+          "width": 0.8067,
+          "height": 0.0992,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-165",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "s Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 165,
+      "originalQuestionNumber": 17,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 79,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-166",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "s Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 166,
+      "originalQuestionNumber": 13,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 79,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.211,
+          "width": 0.8067,
+          "height": 0.124,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-167",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "s Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 167,
+      "originalQuestionNumber": 7,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 80,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.5762,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-168",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 168,
+      "originalQuestionNumber": 3,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 80,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7306,
+          "width": 0.8067,
+          "height": 0.1055,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-169",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 169,
+      "originalQuestionNumber": 6,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 81,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2216,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-170",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 170,
+      "originalQuestionNumber": 17,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "2",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 81,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3397,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-171",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 171,
+      "originalQuestionNumber": 17,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 81,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4666,
+          "width": 0.8067,
+          "height": 0.133,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-172",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 172,
+      "originalQuestionNumber": 2,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 81,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.633,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-173",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 173,
+      "originalQuestionNumber": 2,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 82,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.4591,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-174",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 174,
+      "originalQuestionNumber": 5,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 82,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5772,
+          "width": 0.8067,
+          "height": 0.2739,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-175",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 175,
+      "originalQuestionNumber": 18,
+      "examDate": "2022-06-28",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "1",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 83,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.0929,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-176",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 176,
+      "originalQuestionNumber": 7,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 83,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.211,
+          "width": 0.8067,
+          "height": 0.2079,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-177",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 177,
+      "originalQuestionNumber": 1,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 83,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4524,
+          "width": 0.8067,
+          "height": 0.2491,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-178",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 178,
+      "originalQuestionNumber": 4,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 84,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.219,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-179",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "p Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 179,
+      "originalQuestionNumber": 5,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 84,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3371,
+          "width": 0.8067,
+          "height": 0.219,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-180",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 180,
+      "originalQuestionNumber": 6,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 84,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6258,
+          "width": 0.8067,
+          "height": 0.1356,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-181",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 181,
+      "originalQuestionNumber": 16,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 84,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.7949,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-182",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 182,
+      "originalQuestionNumber": 4,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 85,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2528,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-183",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 183,
+      "originalQuestionNumber": 15,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "6",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 85,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3709,
+          "width": 0.8067,
+          "height": 0.1256,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-184",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 184,
+      "originalQuestionNumber": 5,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 85,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5299,
+          "width": 0.8067,
+          "height": 0.2454,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-185",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 185,
+      "originalQuestionNumber": 15,
+      "examDate": "2022-07-27",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 85,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.8088,
+          "width": 0.8067,
+          "height": 0.0934,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-186",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 186,
+      "originalQuestionNumber": 3,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "multiple",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": [
+        "A",
+        "D"
+      ],
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 86,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2469,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Multiple-correct answer from source key (A, D). Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-187",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "d and f Block Elements",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 187,
+      "originalQuestionNumber": 22,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "4",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 86,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3651,
+          "width": 0.8067,
+          "height": 0.1224,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-188",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 188,
+      "originalQuestionNumber": 8,
+      "examDate": "2022-06-24",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "D",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 86,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.5572,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-189",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 189,
+      "originalQuestionNumber": 22,
+      "examDate": "2022-06-25",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "766",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 86,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6846,
+          "width": 0.8067,
+          "height": 0.1092,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-190",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 190,
+      "originalQuestionNumber": 7,
+      "examDate": "2022-06-27",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 87,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.6675,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-191",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 191,
+      "originalQuestionNumber": 5,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 88,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.209,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-192",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 192,
+      "originalQuestionNumber": 6,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 88,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3271,
+          "width": 0.8067,
+          "height": 0.1082,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-193",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 193,
+      "originalQuestionNumber": 16,
+      "examDate": "2022-07-25",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "0",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 88,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.4687,
+          "width": 0.8067,
+          "height": 0.1794,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-194",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 194,
+      "originalQuestionNumber": 21,
+      "examDate": "2022-07-28",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 88,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.6816,
+          "width": 0.8067,
+          "height": 0.0939,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-195",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 195,
+      "originalQuestionNumber": 6,
+      "examDate": "2022-07-30",
+      "session": "JUL",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 88,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.809,
+          "width": 0.8067,
+          "height": 0.0987,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-196",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Principles and Processes of Isolation of Metals",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 196,
+      "originalQuestionNumber": 1,
+      "examDate": "2022-06-29",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "C",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 89,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0912,
+          "width": 0.8067,
+          "height": 0.1857,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-197",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "General Principles and Processes of Isolation of Metals",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 197,
+      "originalQuestionNumber": 15,
+      "examDate": "2022-06-30",
+      "session": "JUN",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "3810",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 89,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3104,
+          "width": 0.8067,
+          "height": 0.1462,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-198",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Practical Chemistry and Salt Analysis",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 198,
+      "originalQuestionNumber": 6,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "A",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 90,
+        "cropBox": {
+          "x": 0.1345,
+          "y": 0.0847,
+          "width": 0.7309,
+          "height": 0.695,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-199",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Practical Chemistry and Salt Analysis",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 199,
+      "originalQuestionNumber": 11,
+      "examDate": "2022-06-26",
+      "session": "JUN",
+      "type": "single",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "B",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 91,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.0847,
+          "width": 0.8067,
+          "height": 0.2216,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    },
+    {
+      "id": "2022-CHEM-200",
+      "year": 2022,
+      "subject": "Chemistry",
+      "chapter": "Practical Chemistry and Salt Analysis",
+      "topic": "Inorganic Chemistry",
+      "questionNumber": 200,
+      "originalQuestionNumber": 17,
+      "examDate": "2022-07-29",
+      "session": "JUL",
+      "type": "numerical",
+      "questionLatex": null,
+      "options": [],
+      "correctAnswer": "548",
+      "solution": null,
+      "source": {
+        "sourcePdf": "/assets/aistudio/Chemistry_Top_200_JEE_Main_2022_DOWNLOAD_compressed_bb9c370b.pdf",
+        "sourcePage": 91,
+        "cropBox": {
+          "x": 0.0966,
+          "y": 0.3397,
+          "width": 0.8067,
+          "height": 0.0987,
+          "coordinateSystem": "normalized_top_left"
+        },
+        "cropVerified": true
+      },
+      "needsReview": true,
+      "reviewNote": "Text transcription omitted; question displays directly via verified PDF cropBox."
+    }
+  ]
+}
